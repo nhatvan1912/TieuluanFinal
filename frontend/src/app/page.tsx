@@ -131,12 +131,12 @@ export default function Home() {
       <section className="hero">
         <div className="hero-content">
           <div className="ai-badge" style={{ margin: "0 auto 16px auto" }}>
-            <ion-icon name="sparkles"></ion-icon> AI Powered Curation
+            <ion-icon name="sparkles"></ion-icon> Gợi Ý Thông Minh bởi AI
           </div>
-          <h1>Nâng Tầm <span>Phong Cách</span></h1>
-          <p>Khám phá bộ sưu tập sản phẩm độc quyền được giám tuyển bởi Trí tuệ nhân tạo. Trải nghiệm mua sắm cá nhân hóa chưa từng có.</p>
+          <h1>Mua Sắm <span>Thông Minh Hơn</span></h1>
+          <p>NhatVan Store mang đến trải nghiệm mua sắm được cá nhân hóa bởi AI — từ công nghệ, thời trang đến sách. Sản phẩm phù hợp nhất luôn ở đây, chờ bạn khám phá.</p>
           <button className="btn-primary" onClick={() => window.scrollTo({ top: 800, behavior: 'smooth' })}>
-            Khám phá ngay <ion-icon name="arrow-forward"></ion-icon>
+            Mua sắm ngay <ion-icon name="arrow-forward"></ion-icon>
           </button>
         </div>
       </section>
@@ -163,10 +163,10 @@ export default function Home() {
         <div className="section" style={{ background: "rgba(255, 255, 255, 0.01)", border: "1px solid var(--glass-border)", padding: "32px 24px", borderRadius: "24px" }}>
           <div className="section-title text-center" style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
             <div className="ai-badge" style={{ margin: "0 auto 12px auto", background: "rgba(212, 175, 55, 0.1)", color: "var(--primary)", borderColor: "var(--primary)" }}>
-              <ion-icon name="ticket-outline"></ion-icon> Khuyến Mãi Độc Quyền
+              <ion-icon name="ticket-outline"></ion-icon> Ưu Đãi Hôm Nay
             </div>
-            <h2><ion-icon name="gift-outline" style={{ color: "var(--primary)" }}></ion-icon> Mã Giảm Giá Siêu Hot</h2>
-            <p>Thu thập các mã giảm giá đặc quyền để tiết kiệm hơn cho đơn hàng của bạn</p>
+            <h2><ion-icon name="gift-outline" style={{ color: "var(--primary)" }}></ion-icon> Mã Giảm Giá Dành Cho Bạn</h2>
+            <p>Sử dụng mã ưu đãi để tiết kiệm thêm cho mỗi đơn hàng tại NhatVan Store</p>
           </div>
 
           <div className="vouchers-grid">
@@ -217,10 +217,10 @@ export default function Home() {
         <div className="section" style={{ background: "rgba(212, 175, 55, 0.02)", border: "1px solid rgba(212, 175, 55, 0.12)", padding: "36px 24px", borderRadius: "24px" }}>
           <div className="section-title text-center" style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
             <div className="ai-badge" style={{ margin: "0 auto 12px auto" }}>
-              <ion-icon name="sparkles"></ion-icon> Hybrid Recommendation Engine
+              <ion-icon name="sparkles"></ion-icon> AI Đề Xuất Cho Bạn
             </div>
-            <h2><ion-icon name="analytics-outline" style={{ color: "var(--primary)" }}></ion-icon> Gợi ý cá nhân hóa từ AI</h2>
-            <p>Phân tích hành vi mua sắm, lượt xem và kết nối đồ thị để đưa ra gợi ý tốt nhất cho bạn.</p>
+            <h2><ion-icon name="analytics-outline" style={{ color: "var(--primary)" }}></ion-icon> Sản Phẩm Phù Hợp Với Bạn</h2>
+            <p>Hệ thống AI phân tích lịch sử mua sắm và sở thích của bạn để gợi ý những sản phẩm tốt nhất.</p>
           </div>
 
           <div className="product-grid" style={{ marginTop: "28px" }}>
@@ -254,8 +254,8 @@ export default function Home() {
       <div className="container" style={{ marginTop: "20px" }}>
         <div className="section">
           <div className="section-title text-center" style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
-            <h2><ion-icon name="star" style={{ color: "var(--primary)" }}></ion-icon> Bộ Sưu Tập Giám Tuyển</h2>
-            <p>Tuyệt tác hàng hiệu được cập nhật mới nhất cho riêng bạn</p>
+            <h2><ion-icon name="star" style={{ color: "var(--primary)" }}></ion-icon> Sản Phẩm Nổi Bật</h2>
+            <p>Những sản phẩm chất lượng, đa dạng — được cập nhật liên tục tại NhatVan Store</p>
           </div>
 
           <div className="product-grid">
@@ -269,7 +269,7 @@ export default function Home() {
                     <Skeleton height="40px" width="100%" style={{ marginTop: "auto" }} />
                   </div>
                 ))
-              : products.slice(0, 9).map((p: any) => <ProductCard key={p.id} product={p} />)}
+              : products.map((p: any) => <ProductCard key={p.id} product={p} />)}
           </div>
           
           {!isLoading && products.length === 0 && (

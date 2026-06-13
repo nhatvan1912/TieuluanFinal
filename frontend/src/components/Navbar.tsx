@@ -72,8 +72,8 @@ export default function Navbar() {
   return (
     <>
       <nav className="navbar glass">
-        <Link href="/" className="logo">
-          <ion-icon name="diamond"></ion-icon> Phúc Store
+        <Link href="/" className="logo" style={{ textDecoration: "none" }}>
+          NhatVan Store
         </Link>
         <div className="nav-links">
           <Link href="/">Trang chủ</Link>
