@@ -1,0 +1,9 @@
+Django>=4.2,<5.0
+djangorestframework>=3.14
+django-cors-headers>=4.3
+pymysql>=1.1.0
+cryptography
+requests>=2.31
+PyJWT>=2.8
+kafka-python>=2.0.2
+confluent-kafka>=2.1.1

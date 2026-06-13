@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kênh Người Bán & Quản Trị | PHÚC STORE</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <!-- Admin Navbar -->
+    <nav class="navbar glass">
+        <div class="logo">
+            <ion-icon name="diamond-outline"></ion-icon> PHÚC STORE Kênh Người Bán
+        </div>
+        <div class="nav-links">
+            <a href="index.html"><ion-icon name="storefront-outline"></ion-icon> Về Cửa Hàng</a>
+        </div>
+        <div class="nav-actions">
+            <span id="admin-greeting" style="font-size:0.85rem; color:var(--text-secondary);">
+                <ion-icon name="person-circle-outline" style="font-size:1.2rem; vertical-align:middle;"></ion-icon>
+                <b id="admin-name">Admin</b>
+            </span>
+        </div>
+    </nav>
+
+    <div class="admin-layout">
+        <!-- Sidebar -->
+        <aside class="admin-sidebar">
+            <div class="menu-section">
+                <div class="menu-label">Tổng quan</div>
+                <div class="menu-item active" id="menu-dashboard" onclick="switchTab('dashboard', event)">
+                    <ion-icon name="grid-outline"></ion-icon> Dashboard
+                </div>
+            </div>
+            <div class="menu-section">
+                <div class="menu-label">Quản lý</div>
+                <div class="menu-item" id="menu-products" onclick="switchTab('products', event)">
+                    <ion-icon name="cube-outline"></ion-icon> Sản phẩm
+                </div>
+                <div class="menu-item" id="menu-orders" onclick="switchTab('orders', event)">
+                    <ion-icon name="receipt-outline"></ion-icon> Đơn hàng
+                </div>
+                <div class="menu-item" id="menu-users" onclick="switchTab('users', event)">
+                    <ion-icon name="people-outline"></ion-icon> Người dùng
+                </div>
+                <div class="menu-item" id="menu-shipping" onclick="switchTab('shipping', event)">
+                    <ion-icon name="car-outline"></ion-icon> Vận chuyển
+                </div>
+                <div class="menu-item" id="menu-payments" onclick="switchTab('payments', event)">
+                    <ion-icon name="card-outline"></ion-icon> Thanh toán
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="admin-main">
+            <!-- TAB: Dashboard -->
+            <div id="tab-dashboard" class="tab-content active">
+                <div class="admin-header">
+                    <h1>Dashboard</h1>
+                    <p>Tổng quan hệ thống E-Commerce Microservices</p>
+                </div>
+                <div class="stats-grid" id="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon" style="color:var(--primary);">📦</div>
+                        <div class="stat-value" id="stat-orders">-</div>
+                        <div class="stat-label">Tổng đơn hàng</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="color:var(--success);">💰</div>
+                        <div class="stat-value" id="stat-revenue">-</div>
+                        <div class="stat-label">Doanh thu</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="color:var(--warning);">⏳</div>
+                        <div class="stat-value" id="stat-pending">-</div>
+                        <div class="stat-label">Đang chờ</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="color:var(--info);">👥</div>
+                        <div class="stat-value" id="stat-users">-</div>
+                        <div class="stat-label">Người dùng</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="color:var(--accent);">🛍️</div>
+                        <div class="stat-value" id="stat-products">-</div>
+                        <div class="stat-label">Sản phẩm</div>
+                    </div>
+                </div>
+                <div style="display:flex; gap:20px; flex-wrap:wrap; margin-bottom:24px;">
+                    <div class="panel" style="flex:1; min-width:400px;">
+                        <div class="panel-header"><h2>Doanh thu theo ngày</h2></div>
+                        <div class="chart-container">
+                            <canvas id="revenueChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="panel" style="flex:1; min-width:400px;">
+                        <div class="panel-header"><h2>Đơn hàng gần đây</h2></div>
+                        <table class="data-table">
+                            <thead><tr><th>ID</th><th>User</th><th>Tổng</th><th>Trạng thái</th><th>Ngày</th></tr></thead>
+                            <tbody id="recent-orders"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB: Products -->
+            <div id="tab-products" class="tab-content">
+                <div class="admin-header">
+                    <h1>Quản lý Sản phẩm</h1>
+                    <p>Product Service (PostgreSQL) — Chương 2, Mục 2.3</p>
+                </div>
+                <div style="display:flex; gap:20px; flex-wrap:wrap;">
+                    <!-- Add Product Form -->
+                    <div class="panel" style="flex:0 0 360px;">
+                        <div class="panel-header"><h2>Thêm sản phẩm</h2></div>
+                        <p id="prod-msg" style="font-size:0.85rem; display:none; margin-bottom:12px;"></p>
+                        <div class="form-group">
+                            <label>Danh mục</label>
+                            <select id="prod-category" class="form-input" onchange="toggleCategoryFields()">
+                                <option value="1">Sách (Book)</option>
+                                <option value="2">Điện tử (Electronics)</option>
+                                <option value="3">Thời trang (Fashion)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Tên sản phẩm</label>
+                            <input type="text" id="prod-name" class="form-input" placeholder="VD: MacBook Pro M3">
+                        </div>
+                        <div style="display:flex; gap:12px;">
+                            <div class="form-group" style="flex:1;">
+                                <label>Giá (USD)</label>
+                                <input type="number" id="prod-price" class="form-input" placeholder="999">
+                            </div>
+                            <div class="form-group" style="flex:1;">
+                                <label>Kho</label>
+                                <input type="number" id="prod-stock" class="form-input" placeholder="10">
+                            </div>
+                        </div>
+                        <!-- Book fields -->
+                        <div id="fields-book" style="background:rgba(255,255,255,0.03); padding:12px; border-radius:8px; margin-bottom:12px;">
+                            <div style="font-size:0.75rem; color:var(--text-muted); margin-bottom:8px;">Thông tin Sách</div>
+                            <input type="text" id="book-author" placeholder="Tác giả" class="form-input mb-1">
+                            <input type="text" id="book-publisher" placeholder="Nhà xuất bản" class="form-input mb-1">
+                            <input type="text" id="book-isbn" placeholder="ISBN" class="form-input">
+                        </div>
+                        <!-- Electronics fields -->
+                        <div id="fields-electronics" style="display:none; background:rgba(255,255,255,0.03); padding:12px; border-radius:8px; margin-bottom:12px;">
+                            <div style="font-size:0.75rem; color:var(--text-muted); margin-bottom:8px;">Thông tin Điện tử</div>
+                            <input type="text" id="elec-brand" placeholder="Thương hiệu" class="form-input mb-1">
+                            <input type="number" id="elec-warranty" placeholder="Bảo hành (tháng)" class="form-input">
+                        </div>
+                        <!-- Fashion fields -->
+                        <div id="fields-fashion" style="display:none; background:rgba(255,255,255,0.03); padding:12px; border-radius:8px; margin-bottom:12px;">
+                            <div style="font-size:0.75rem; color:var(--text-muted); margin-bottom:8px;">Thông tin Thời trang</div>
+                            <input type="text" id="fash-size" placeholder="S/M/L/XL" class="form-input mb-1">
+                            <input type="text" id="fash-color" placeholder="Màu sắc" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label>URL Hình (tùy chọn)</label>
+                            <input type="text" id="prod-image" class="form-input" placeholder="https://...">
+                        </div>
+                        <button class="btn-primary w-100" onclick="addProduct()">Tạo sản phẩm</button>
+                    </div>
+                    <!-- Product List -->
+                    <div class="panel" style="flex:1; min-width:400px;">
+                        <div class="panel-header"><h2>Danh sách sản phẩm</h2></div>
+                        <table class="data-table">
+                            <thead><tr><th>ID</th><th>Tên</th><th>Danh mục</th><th>Kho</th><th>Giá</th><th></th></tr></thead>
+                            <tbody id="admin-product-list"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB: Orders -->
+            <div id="tab-orders" class="tab-content">
+                <div class="admin-header">
+                    <h1>Quản lý Đơn hàng</h1>
+                    <p>Order Service (MySQL) — Chương 2, Mục 2.6</p>
+                </div>
+                <div class="panel">
+                    <div class="panel-header"><h2>Tất cả đơn hàng</h2></div>
+                    <table class="data-table">
+                        <thead><tr><th>ID</th><th>User ID</th><th>Sản phẩm</th><th>Tổng</th><th>Trạng thái</th><th>Ngày</th><th>Hành động</th></tr></thead>
+                        <tbody id="admin-orders-list"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- TAB: Users -->
+            <div id="tab-users" class="tab-content">
+                <div class="admin-header">
+                    <h1>Quản lý Người dùng</h1>
+                    <p>User Service (MySQL) — RBAC: Admin, Staff, Customer (Chương 2, Mục 2.4.3)</p>
+                </div>
+                <div class="panel">
+                    <div class="panel-header"><h2>Danh sách người dùng</h2></div>
+                    <table class="data-table">
+                        <thead><tr><th>ID</th><th>Username</th><th>Tên</th><th>Email</th><th>Role</th><th>Hành động</th></tr></thead>
+                        <tbody id="admin-users-list"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- TAB: Shipping -->
+            <div id="tab-shipping" class="tab-content">
+                <div class="admin-header">
+                    <h1>Quản lý Vận chuyển</h1>
+                    <p>Shipping Service (MySQL) — Trạng thái: Processing → Shipping → Delivered (Chương 2, Mục 2.8)</p>
+                </div>
+                <div class="panel">
+                    <div class="panel-header"><h2>Danh sách shipments</h2></div>
+                    <table class="data-table">
+                        <thead><tr><th>ID</th><th>Order</th><th>Địa chỉ</th><th>Trạng thái</th><th>Ngày tạo</th><th>Hành động</th></tr></thead>
+                        <tbody id="admin-shipping-list"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- TAB: Payments -->
+            <div id="tab-payments" class="tab-content">
+                <div class="admin-header">
+                    <h1>Thanh toán</h1>
+                    <p>Payment Service (MySQL) — Trạng thái: Pending, Success, Failed (Chương 2, Mục 2.7)</p>
+                </div>
+                <div class="panel">
+                    <div class="panel-header"><h2>Danh sách thanh toán</h2></div>
+                    <table class="data-table">
+                        <thead><tr><th>ID</th><th>Order</th><th>Số tiền</th><th>Trạng thái</th><th>Ngày</th></tr></thead>
+                        <tbody id="admin-payments-list"></tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="toast" class="toast"></div>
+    <script src="js/auth.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

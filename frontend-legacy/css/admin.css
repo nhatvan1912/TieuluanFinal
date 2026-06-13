@@ -1,0 +1,106 @@
+/* ====================================================
+   Admin Dashboard Light Theme
+   ==================================================== */
+
+:root {
+    --bg-dark: #f3f4f6;
+    --bg-surface: #ffffff;
+    --bg-card: #ffffff;
+    --bg-elevated: #f9fafb;
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --primary-glow: rgba(37, 99, 235, 0.2);
+    --accent: #3b82f6;
+    --accent-glow: rgba(59, 130, 246, 0.2);
+    --success: #16a34a;
+    --warning: #d97706;
+    --danger: #dc2626;
+    --info: #0284c7;
+    --text: #111827;
+    --text-secondary: #374151;
+    --text-muted: #6b7280;
+    --glass-border: #e5e7eb;
+    --glass-border-hover: #d1d5db;
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+body {
+    background-image: none;
+    background-color: var(--bg-dark);
+}
+
+/* Override glassmorphism for admin */
+.glass {
+    background: #ffffff;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border-bottom: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-sm);
+}
+.navbar.scrolled {
+    background: #ffffff;
+}
+
+.logo {
+    background: none;
+    -webkit-text-fill-color: var(--primary);
+    color: var(--primary);
+}
+
+.admin-sidebar {
+    background: #ffffff;
+    border-right: 1px solid var(--glass-border);
+}
+
+.panel, .stat-card {
+    background: #ffffff;
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-sm);
+}
+
+.panel-header {
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.data-table th {
+    background: #f9fafb;
+    border-bottom: 2px solid var(--glass-border);
+}
+.data-table td {
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.form-input {
+    background: #ffffff;
+    border: 1px solid #d1d5db;
+    color: var(--text);
+}
+
+.form-input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.admin-header h1 {
+    color: var(--text);
+}
+
+/* Remove gradient button backgrounds in admin for a cleaner look */
+.btn-primary {
+    background: var(--primary);
+}
+.btn-primary:hover {
+    background: var(--primary-hover);
+    box-shadow: var(--shadow-sm);
+    transform: none;
+}
+
+/* Chart Container */
+.chart-container {
+    position: relative;
+    height: 300px;
+    width: 100%;
+    margin-top: 20px;
+}

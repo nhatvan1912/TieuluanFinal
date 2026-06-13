@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đơn hàng của tôi | PHÚC ARTISAN</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <nav class="navbar glass">
+        <a href="index.html" class="logo" style="text-decoration:none;">
+            <ion-icon name="diamond-outline"></ion-icon> PHÚC STORE
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Trang Chủ</a>
+            <a href="index.html#products-section">Sản Phẩm</a>
+            <div class="dropdown">
+                <a href="index.html#products-section" class="dropdown-toggle">Bộ Sưu Tập <ion-icon name="chevron-down-outline"></ion-icon></a>
+                <div class="dropdown-menu" id="category-menu">
+                    <!-- Loaded dynamically -->
+                </div>
+            </div>
+            <a href="#">Tạp Chí</a>
+            <a href="orders.html" class="active">Đơn Hàng</a>
+        </div>
+        <div class="nav-actions">
+            <span id="user-greeting" style="display:none;">
+                <b id="user-name" style="color:var(--primary);"></b>
+            </span>
+            <a href="cart.html" class="cart-icon">
+                <ion-icon name="bag-outline"></ion-icon>
+                <span class="badge" id="cart-badge">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <div class="orders-container container">
+        <div class="section-title" style="margin-top:16px;">
+            <h2><ion-icon name="receipt-outline" style="color:var(--primary);"></ion-icon> Đơn hàng của tôi</h2>
+            <p>Theo dõi trạng thái đơn hàng và vận chuyển</p>
+        </div>
+
+        <div id="orders-list">
+            <div class="empty-state">
+                <ion-icon name="bag-outline"></ion-icon>
+                <p>Đang tải đơn hàng...</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+    <script src="js/auth.js"></script>
+    <script>
+        const ordersContainer = document.getElementById('orders-list');
+
+        async function loadOrders() {
+            const uid = Auth.getUserId();
+            if (!uid) {
+                ordersContainer.innerHTML = `
+                    <div class="empty-state">
+                        <ion-icon name="lock-closed-outline"></ion-icon>
+                        <p>Vui lòng <a href="index.html" style="color:var(--primary);">đăng nhập</a> để xem đơn hàng.</p>
+                    </div>`;
+                return;
+            }
+
+            try {
+                const res = await API.get(`/api/orders/?user_id=${uid}`);
+                const orders = await res.json();
+
+                if (!orders.length) {
+                    ordersContainer.innerHTML = `
+                        <div class="empty-state">
+                            <ion-icon name="bag-outline"></ion-icon>
+                            <p>Bạn chưa có đơn hàng nào.</p>
+                            <a href="index.html" class="btn-primary mt-2" style="display:inline-flex;"><ion-icon name="flash-outline"></ion-icon> Mua sắm ngay</a>
+                        </div>`;
+                    return;
+                }
+
+                let html = '';
+                for (const order of orders) {
+                    // Fetch shipping status
+                    let shippingHtml = '';
+                    try {
+                        const shipRes = await API.get(`/api/shipping/status?order_id=${order.id}`);
+                        if (shipRes.ok) {
+                            const ship = await shipRes.json();
+                            shippingHtml = `
+                                <div style="margin-top:12px; padding:12px; background:rgba(255,255,255,0.03); border-radius:8px; border:1px solid var(--glass-border);">
+                                    <div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:4px;">
+                                        <ion-icon name="car-outline"></ion-icon> Vận chuyển
+                                    </div>
+                                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                                        <span style="font-size:0.85rem;">Địa chỉ: ${ship.address}</span>
+                                        ${statusBadge(ship.status)}
+                                    </div>
+                                </div>`;
+                        }
+                    } catch {}
+
+                    // Fetch payment status
+                    let paymentHtml = '';
+                    try {
+                        const payRes = await API.get(`/api/payment/status?order_id=${order.id}`);
+                        if (payRes.ok) {
+                            const pay = await payRes.json();
+                            paymentHtml = `
+                                <div style="display:flex; align-items:center; gap:8px; margin-top:8px; font-size:0.8rem; color:var(--text-muted);">
+                                    <ion-icon name="card-outline"></ion-icon> Thanh toán: ${statusBadge(pay.status)}
+                                    <span style="margin-left:auto;">${formatPrice(pay.amount)}</span>
+                                </div>`;
+                        }
+                    } catch {}
+
+                    const itemsHtml = order.items ? order.items.map(it =>
+                        `<li style="padding:4px 0; display:flex; justify-content:space-between;"><span>Sản phẩm #${it.product_id} × ${it.quantity}</span><span style="color:var(--primary); font-weight:600;">${formatPrice(it.price * it.quantity)}</span></li>`
+                    ).join('') : '';
+
+                    // Build timeline
+                    let shipStatus = '';
+                    try {
+                        const shipRes2 = await API.get(`/api/shipping/status?order_id=${order.id}`);
+                        if (shipRes2.ok) { const s2 = await shipRes2.json(); shipStatus = s2.status; }
+                    } catch {}
+
+                    const timelineSteps = [
+                        { label: 'Đặt hàng', done: true },
+                        { label: 'Thanh toán', done: order.status === 'PAID_AND_PROCESSING' || order.status === 'COMPLETED' },
+                        { label: 'Đang giao', done: shipStatus === 'Shipping' || shipStatus === 'Delivered' },
+                        { label: 'Hoàn thành', done: shipStatus === 'Delivered' || order.status === 'COMPLETED' }
+                    ];
+                    // Determine active step
+                    let activeIdx = 0;
+                    for (let si = timelineSteps.length - 1; si >= 0; si--) {
+                        if (timelineSteps[si].done) { activeIdx = si; break; }
+                    }
+                    const isFailed = order.status === 'PAYMENT_FAILED' || order.status === 'CANCELLED';
+
+                    const timelineHtml = isFailed ? '' : `
+                        <div class="order-timeline">
+                            ${timelineSteps.map((step, idx) => `
+                                <div class="timeline-step ${step.done ? 'completed' : ''} ${idx === activeIdx && !timelineSteps[timelineSteps.length-1].done ? 'active' : ''}">
+                                    <div class="tl-dot">${step.done ? '✓' : idx + 1}</div>
+                                    <div class="tl-label">${step.label}</div>
+                                </div>
+                            `).join('')}
+                        </div>`;
+
+                    html += `
+                        <div class="order-card">
+                            <div class="order-card-header">
+                                <h3>Đơn #${order.id}</h3>
+                                <div style="display:flex; align-items:center; gap:12px;">
+                                    ${statusBadge(order.status)}
+                                    <span style="font-size:0.8rem; color:var(--text-muted);">${formatDate(order.created_at)}</span>
+                                </div>
+                            </div>
+                            ${timelineHtml}
+                            <ul class="order-items" style="list-style:none; padding:0;">${itemsHtml}</ul>
+                            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px; padding-top:12px; border-top:1px solid var(--glass-border);">
+                                <span style="color:var(--text-muted); font-size:0.85rem;">Tổng tiền</span>
+                                <b style="color:var(--primary); font-size:1.1rem;">${formatPrice(order.total_price)}</b>
+                            </div>
+                            ${paymentHtml}
+                            ${shippingHtml}
+                        </div>`;
+                }
+                ordersContainer.innerHTML = html;
+            } catch (e) {
+                console.error(e);
+                ordersContainer.innerHTML = '<div class="empty-state"><p>Lỗi tải đơn hàng. Vui lòng thử lại.</p></div>';
+            }
+        }
+
+        // Update badge
+        const cart = JSON.parse(localStorage.getItem('ecom_cart')) || [];
+        document.getElementById('cart-badge').innerText = cart.reduce((s, i) => s + i.quantity, 0);
+        const u = Auth.getUser();
+        if (u) {
+            document.getElementById('user-greeting').style.display = 'inline';
+            document.getElementById('user-name').innerText = u.name;
+        }
+
+        async function loadCategories() {
+            const menu = document.getElementById('category-menu');
+            if (!menu) return;
+            try {
+                const res = await API.get('/api/products/categories');
+                if (res.ok) {
+                    const categories = await res.json();
+                    menu.innerHTML = '';
+                    categories.forEach(c => {
+                        menu.innerHTML += `<a href="index.html#products-section" onclick="showToast('Đang hiển thị danh mục: ${c.name}')">${c.name}</a>`;
+                    });
+                }
+            } catch (e) {}
+        }
+
+        loadOrders();
+        loadCategories();
+    </script>
+</body>
+</html>

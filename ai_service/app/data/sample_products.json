@@ -1,0 +1,1345 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Dell Inspiron 15",
+    "description": "Laptop văn phòng Dell Inspiron 15 inch màn hình FHD, CPU Intel Core i5 thế hệ mới, RAM 8GB, SSD 256GB tốc độ cao. Thiết kế bền bỉ, bàn phím tốt, pin lâu. Phù hợp cho công việc văn phòng, soạn thảo văn bản và học tập.",
+    "price": 12500000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 2,
+    "name": "Laptop ASUS ROG Strix G15",
+    "description": "Laptop gaming cao cấp ASUS ROG Strix G15, CPU AMD Ryzen 7 mạnh mẽ, card đồ họa rời NVIDIA RTX 4060, RAM 16GB DDR5, SSD 512GB NVMe. Hệ thống tản nhiệt thông minh ROG, đèn LED RGB cá tính. Hiệu năng đỉnh cao cho gaming, render video và thiết kế đồ họa.",
+    "price": 28900000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 3,
+    "name": "MacBook Air M2",
+    "description": "Apple MacBook Air với chip M2 cực mạnh và tiết kiệm điện, màn hình Liquid Retina 13.6 inch siêu sắc nét, 8GB RAM, 256GB SSD. Thiết kế nhôm nguyên khối siêu mỏng nhẹ không quạt êm ái, thời lượng pin lên tới 18 tiếng liên tục. Màu Space Gray thời thượng.",
+    "price": 27990000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 4,
+    "name": "Laptop Lenovo ThinkPad E14",
+    "description": "Laptop doanh nhân siêu bền bỉ Lenovo ThinkPad E14, CPU Intel Core i7 hiệu năng cao, RAM 16GB, SSD 512GB. Bàn phím gõ êm ái hàng đầu thế giới, bảo mật vân tay một chạm, độ bền chuẩn quân đội. Phù hợp cho lập trình viên, doanh nhân và người làm việc cường độ cao.",
+    "price": 18500000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 5,
+    "name": "Laptop HP Pavilion 14",
+    "description": "Laptop thời trang HP Pavilion 14 inch Full HD IPS, CPU Intel Core i5, RAM 8GB, SSD 512GB NVMe. Vỏ nhôm màu vàng sang trọng, âm thanh B&O chất lượng cao. Thiết kế mỏng nhẹ, thanh lịch cho học sinh sinh viên và nhân viên văn phòng.",
+    "price": 14200000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 6,
+    "name": "Laptop Acer Nitro 5 Gaming",
+    "description": "Laptop gaming quốc dân Acer Nitro 5, CPU Intel Core i5 thế hệ mới, card đồ họa rời NVIDIA RTX 3050, RAM 8GB DDR4, SSD 512GB. Màn hình gaming 144Hz mượt mà. Hệ thống tản nhiệt CoolBoost độc quyền hoạt động mát mẻ. Đây là lựa chọn entry-gaming tốt nhất tầm giá.",
+    "price": 16900000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 7,
+    "name": "Laptop giá rẻ HP 245 G9",
+    "description": "Laptop phổ thông học tập làm việc HP 245 G9. CPU AMD Ryzen 5 hiệu quả, RAM 8GB, SSD 256GB NVMe tốc độ cao. Thiết kế mỏng nhẹ dễ di chuyển, bàn phím gõ êm ái. Lựa chọn tối ưu, cực tốt cho học sinh sinh viên tìm kiếm laptop học tập giá rẻ.",
+    "price": 8990000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 8,
+    "name": "MacBook Pro 14 M3",
+    "description": "Apple MacBook Pro 14 inch trang bị chip Apple M3 hiệu năng xử lý đồ họa đột phá. 8GB RAM bộ nhớ thống nhất, 512GB ổ cứng SSD. Màn hình Liquid Retina XDR độ sáng cực đại 1600 nits siêu đẹp, thiết kế sang trọng, thời lượng pin sử dụng cả ngày lên tới 22 tiếng.",
+    "price": 39990000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 9,
+    "name": "Laptop ASUS Zenbook 14 OLED",
+    "description": "Laptop cao cấp siêu mỏng nhẹ ASUS Zenbook 14 OLED. Trang bị màn hình OLED độ phân giải 3K, tần số quét 120Hz mượt mà, độ chuẩn màu 100% DCI-P3 chuyên nghiệp. CPU Intel Core Ultra 5 tích hợp AI, RAM 16GB DDR5, SSD 512GB. Khối lượng siêu nhẹ chỉ 1.2kg.",
+    "price": 22990000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 10,
+    "name": "Laptop MSI Katana 15 Gaming",
+    "description": "Laptop chơi game MSI Katana 15, vi xử lý Intel Core i7 mạnh mẽ, card đồ họa NVIDIA RTX 4050, RAM 16GB DDR5, SSD 512GB NVMe. Màn hình 15.6 inch FHD 144Hz chuyên game, bàn phím LED RGB 4 vùng cá tính.",
+    "price": 21490000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 11,
+    "name": "Laptop Lenovo Legion 5",
+    "description": "Laptop gaming cao cấp Lenovo Legion 5. Vi xử lý AMD Ryzen 7, đồ họa NVIDIA RTX 4060, RAM 16GB, SSD 512GB. Màn hình lớn 15.6 inch độ phân giải 2K WQHD tần số quét 165Hz sắc nét mượt mà, tản nhiệt Legion Coldfront tối ưu.",
+    "price": 32990000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 12,
+    "name": "Laptop Dell Vostro 3430",
+    "description": "Laptop văn phòng học tập giá rẻ Dell Vostro 3430. Trang bị CPU Intel Core i3 thế hệ 13, RAM 8GB, ổ cứng SSD 256GB tốc độ cao, màn hình 14 inch Full HD chống lóa. Thiết kế nhỏ gọn, bền bỉ thích hợp di chuyển hàng ngày.",
+    "price": 11490000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 13,
+    "name": "Laptop Acer Aspire 7",
+    "description": "Laptop học tập và chơi game nhẹ Acer Aspire 7. Trang bị vi xử lý AMD Ryzen 5, card đồ họa rời NVIDIA GTX 1650, RAM 8GB, SSD 512GB. Thiết kế tối giản lịch lãm ẩn chứa sức mạnh phần cứng tốt, hệ thống tản nhiệt 2 quạt mát mẻ.",
+    "price": 15990000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 14,
+    "name": "Laptop Gigabyte G5 Gaming",
+    "description": "Laptop gaming giá tốt Gigabyte G5. Trang bị CPU Intel Core i5, card đồ họa rời NVIDIA RTX 3050, RAM 8GB DDR4, SSD 512GB. Màn hình 15.6 inch FHD IPS 144Hz mượt mà cho trải nghiệm game esport hoàn hảo.",
+    "price": 18490000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 15,
+    "name": "MacBook Air M3 13 inch",
+    "description": "Apple MacBook Air 13.6 inch trang bị vi xử lý Apple M3 thế hệ mới siêu nhanh. RAM 8GB, SSD 256GB. Thiết kế nhôm nguyên khối siêu mỏng nhẹ sang trọng, màn hình Liquid Retina sắc nét, thời lượng pin sử dụng cả ngày lên tới 18 tiếng.",
+    "price": 29990000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 16,
+    "name": "Laptop LG Gram 16",
+    "description": "Laptop siêu nhẹ cao cấp LG Gram 16 inch. Khối lượng siêu tưởng chỉ 1.19kg, màn hình lớn tỷ lệ 16:10 độ phân giải WQXGA IPS chuẩn màu. CPU Intel Core i7 thế hệ mới, RAM 16GB, SSD 512GB, thời lượng pin siêu khủng 80Wh dùng cả ngày.",
+    "price": 38990000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 17,
+    "name": "Laptop HP Victus 16 Gaming",
+    "description": "Laptop gaming màn hình lớn HP Victus 16. Màn hình 16.1 inch FHD IPS 144Hz, CPU AMD Ryzen 5 mạnh mẽ, card đồ họa rời NVIDIA RTX 4050, RAM 16GB DDR5, SSD 512GB. Thiết kế sang trọng tối giản không quá hầm hố, thích hợp học tập và làm việc.",
+    "price": 23990000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 18,
+    "name": "Laptop Dell Latitude 5430",
+    "description": "Laptop doanh nghiệp chuyên nghiệp Dell Latitude 5430. Thiết kế vỏ nhựa sinh học thân thiện môi trường, độ bền cao đạt chuẩn quân sự. Trang bị CPU Intel Core i5, RAM 8GB, SSD 256GB, tích hợp nhiều cổng kết nối và các tính năng bảo mật nâng cao.",
+    "price": 16800000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 19,
+    "name": "Laptop ASUS TUF Gaming A15",
+    "description": "Laptop gaming bền bỉ chuẩn quân đội ASUS TUF Gaming A15. Trang bị CPU AMD Ryzen 7, card đồ họa rời NVIDIA RTX 3050, RAM 8GB, SSD 512GB. Màn hình 15.6 inch FHD IPS 144Hz hỗ trợ Adaptive-Sync, pin dung lượng lớn 90Wh.",
+    "price": 20990000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 20,
+    "name": "Laptop SingPC M14",
+    "description": "Laptop phổ thông giá siêu rẻ SingPC M14. Trang bị CPU Intel Celeron, RAM 4GB, ổ cứng SSD 128GB, màn hình 14 inch HD. Phù hợp cho học sinh tiểu học học tập trực tuyến, tra cứu thông tin cơ bản và xem video giải trí.",
+    "price": 7490000,
+    "category": "Laptop",
+    "category_id": 1
+  },
+  {
+    "id": 21,
+    "name": "iPhone 15 Pro Max 256GB",
+    "description": "Điện thoại Apple iPhone 15 Pro Max, dung lượng 256GB. Trang bị chip Apple A17 Pro tiến trình 3nm siêu mạnh mẽ, khung viền Titanium siêu nhẹ và bền, cổng sạc USB-C hỗ trợ truyền dữ liệu nhanh. Cụm camera chuyên nghiệp 48MP zoom quang học 5x. Màu sắc Natural Titanium sang trọng.",
+    "price": 34990000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 22,
+    "name": "Samsung Galaxy S24 Ultra",
+    "description": "Siêu phẩm flagship Samsung Galaxy S24 Ultra, chip Snapdragon 8 Gen 3 for Galaxy, tích hợp sẵn bút thông minh S-Pen. Khung viền Titanium bền bỉ, camera độ phân giải khủng 200MP siêu zoom 100x. Tích hợp sâu các tính năng Galaxy AI thông minh như dịch thuật trực tiếp, trợ lý ghi chú.",
+    "price": 31990000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 23,
+    "name": "Xiaomi 14 Ultra",
+    "description": "Điện thoại cao cấp nhất của Xiaomi, hợp tác cùng thương hiệu máy ảnh danh tiếng Leica. Trang bị ống kính quang học Leica Summilux, cảm biến 1 inch, chip Snapdragon 8 Gen 3, màn hình AMOLED 2K 120Hz siêu sáng. Hỗ trợ sạc siêu nhanh 90W không dây 80W.",
+    "price": 23990000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 24,
+    "name": "OPPO Find X7 Ultra",
+    "description": "Điện thoại chụp ảnh đỉnh cao OPPO Find X7 Ultra. Hệ thống camera Hasselblad kép đầu tiên trên thế giới, vi xử lý Qualcomm Snapdragon 8 Gen 3, màn hình cong siêu nét, sạc nhanh SuperVOOC 100W, dung lượng pin lớn 5000mAh.",
+    "price": 22990000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 25,
+    "name": "Samsung Galaxy A55 5G",
+    "description": "Điện thoại phân khúc tầm trung đáng mua nhất Samsung Galaxy A55 5G. CPU Exynos 1480 tối ưu tốt, camera chính 50MP chống rung OIS cực tốt trong tầm giá, pin 5000mAh dùng cả ngày. Thiết kế mặt lưng kính cao cấp, chuẩn kháng nước bụi IP67.",
+    "price": 9990000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 26,
+    "name": "iPhone 15 128GB",
+    "description": "Điện thoại Apple iPhone 15 bản tiêu chuẩn dung lượng 128GB. Trang bị Dynamic Island tiện lợi độc đáo, cổng sạc USB-C mới, camera chính độ phân giải 48MP zoom quang học 2x tiện lợi, vi xử lý A16 Bionic mượt mà, nhiều màu pastel trẻ trung đẹp mắt.",
+    "price": 19990000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 27,
+    "name": "Samsung Galaxy A35 5G",
+    "description": "Điện thoại tầm trung giá tốt Samsung Galaxy A35 5G. Thiết kế hiện đại viền nổi độc đáo, vi xử lý Exynos 1380 ổn định, màn hình Super AMOLED 120Hz sắc nét. Bộ ba camera 50MP chụp đêm sáng rõ, pin dung lượng lớn 5000mAh hỗ trợ sạc nhanh 25W.",
+    "price": 7990000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 28,
+    "name": "iPhone 13 128GB",
+    "description": "Điện thoại thông minh Apple iPhone 13 dung lượng 128GB. Trang bị vi xử lý Apple A15 Bionic mạnh mẽ mượt mà, màn hình OLED Super Retina XDR sắc nét, hệ thống camera kép chụp ảnh thiếu sáng ấn tượng, thời lượng pin cải tiến dài lâu.",
+    "price": 13990000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 29,
+    "name": "Samsung Galaxy S24 FE",
+    "description": "Điện thoại cận cao cấp Samsung Galaxy S24 Fan Edition. Trang bị hiệu năng mạnh mẽ với vi xử lý Exynos 2400e, màn hình Dynamic AMOLED 2X 120Hz mượt mà. Hệ thống camera sau tích hợp AI thông minh chụp ảnh đêm đỉnh cao ProVisual Engine.",
+    "price": 16990000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 30,
+    "name": "Xiaomi Redmi Note 13 Pro 5G",
+    "description": "Điện thoại tầm trung cấu hình khủng Xiaomi Redmi Note 13 Pro. Trang bị camera độ phân giải cực cao 200MP chống rung OIS, màn hình hiển thị AMOLED 1.5K 120Hz siêu nét, sạc siêu tốc công suất 67W, pin lớn 5100mAh.",
+    "price": 6490000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 31,
+    "name": "Oppo Reno11 F 5G",
+    "description": "Điện thoại thời trang mỏng nhẹ Oppo Reno11 F. Thiết kế họa tiết vân kim cương độc đáo, camera chính siêu nét 64MP chụp chân dung xóa phông tự nhiên, màn hình AMOLED tràn viền 120Hz sắc nét, sạc nhanh SuperVOOC công suất 67W.",
+    "price": 8490000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 32,
+    "name": "Realme C67 8GB/128GB",
+    "description": "Điện thoại giá rẻ cấu hình mạnh mẽ Realme C67. Trang bị vi xử lý Snapdragon 685 hiệu quả tiết kiệm pin, RAM lớn 8GB đa nhiệm mượt mà, camera chính 108MP chụp ảnh siêu nét zoom 3x cảm biến, pin trâu dung lượng 5000mAh.",
+    "price": 3990000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 33,
+    "name": "Vivo V30 5G",
+    "description": "Điện thoại chụp ảnh chân dung nghệ thuật Vivo V30. Trang bị hệ thống ánh sáng Aura độc quyền tự động điều chỉnh nhiệt độ màu theo môi trường, camera selfie 50MP góc rộng, thiết kế thân máy siêu mỏng nhẹ, pin lớn 5000mAh, sạc nhanh 80W.",
+    "price": 12990000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 34,
+    "name": "OnePlus 12R 5G",
+    "description": "Điện thoại chuyên game cao cấp OnePlus 12R. Trang bị vi xử lý Qualcomm Snapdragon 8 Gen 2 hiệu năng cực mạnh, hệ thống tản nhiệt buồng hơi VC siêu lớn giúp chơi game không bị nóng máy, màn hình AMOLED LTPO4.0 1.5K 120Hz mượt mà, pin khủng 5500mAh.",
+    "price": 14990000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 35,
+    "name": "iPhone 14 Pro 128GB",
+    "description": "Điện thoại cao cấp Apple iPhone 14 Pro dung lượng 128GB. Thiết kế màn hình Dynamic Island độc đáo đột phá, camera chính độ phân giải cao 48MP, tính năng màn hình luôn hiển thị Always-On Display, vi xử lý A16 Bionic hiệu năng mượt mà ổn định lâu dài.",
+    "price": 22490000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 36,
+    "name": "Samsung Galaxy Z Fold5 5G",
+    "description": "Điện thoại màn hình gập cao cấp nhất Samsung Galaxy Z Fold5. Bản lề Flex mới giúp gập phẳng hoàn toàn không kẽ hở, màn hình lớn 7.6 inch khi mở ra mang lại trải nghiệm đa nhiệm tuyệt vời như máy tính bảng, tương thích bút S-Pen, chip Snapdragon 8 Gen 2.",
+    "price": 35990000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 37,
+    "name": "Samsung Galaxy Z Flip5 5G",
+    "description": "Điện thoại gập vỏ sò thời thượng Samsung Galaxy Z Flip5. Sở hữu màn hình ngoài Flex Window kích thước lớn 3.4 inch độc đáo chụp hình quay phim tiện lợi, bản lề gập khít không khoảng hở, thiết kế nhỏ gọn thời trang bỏ túi dễ dàng.",
+    "price": 18990000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 38,
+    "name": "Xiaomi Redmi 13C 6GB/128GB",
+    "description": "Điện thoại phổ thông giá rẻ Xiaomi Redmi 13C. Trang bị màn hình lớn kích thước 6.74 inch mượt mà tần số quét 90Hz bảo vệ mắt, camera chính 50MP chụp ảnh tốt, pin dung lượng lớn 5000mAh hỗ trợ sạc nhanh công suất 18W USB-C.",
+    "price": 2790000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 39,
+    "name": "POCO X6 Pro 5G 8GB/256GB",
+    "description": "Điện thoại hiệu năng cực khủng giá tầm trung POCO X6 Pro. Trang bị vi xử lý MediaTek Dimensity 8300-Ultra vô địch phân khúc, màn hình AMOLED CrystalRes 1.5K tần số quét 120Hz siêu nét, tản nhiệt LiquidCool 2.0 chơi game liên tục mượt mà.",
+    "price": 8190000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 40,
+    "name": "iPhone SE 2022 64GB",
+    "description": "Điện thoại Apple thiết kế nhỏ gọn truyền thống iPhone SE thế hệ 3. Sở hữu phím Home vật lý tích hợp vân tay Touch ID quen thuộc, sức mạnh phần cứng vượt trội với chip Apple A15 Bionic dùng chung với iPhone 13, kết nối mạng di động siêu nhanh 5G.",
+    "price": 9990000,
+    "category": "Điện thoại",
+    "category_id": 2
+  },
+  {
+    "id": 41,
+    "name": "Tai nghe Sony WH-1000XM5",
+    "description": "Tai nghe chụp tai (Over-ear) chống ồn chủ động không dây Sony WH-1000XM5. Bộ xử lý chống ồn kép HD QN1 chuyên biệt mang lại khả năng cách âm tuyệt hảo. Kết nối Bluetooth 5.2 đa thiết bị, thời lượng pin lên đến 30 giờ, âm thanh chất lượng cao Hi-Res Audio.",
+    "price": 7490000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 42,
+    "name": "AirPods Pro 2 USB-C",
+    "description": "Tai nghe True Wireless Apple AirPods Pro thế hệ thứ 2 tích hợp hộp sạc cổng USB-C. Trang bị chip Apple H2 cho hiệu quả chống ồn chủ động (ANC) tốt gấp đôi thế hệ trước. Hỗ trợ chế độ Xuyên âm thích ứng, Âm thanh không gian cá nhân hóa và thời lượng pin 6 tiếng mỗi lần sạc.",
+    "price": 5990000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 43,
+    "name": "Tai nghe Sony WF-1000XM5",
+    "description": "Tai nghe True Wireless cao cấp Sony WF-1000XM5 chống ồn tốt nhất hiện nay. Trang bị bộ xử lý tích hợp V2 và bộ màng loa Dynamic Driver X mang lại chất âm chân thực sâu lắng, hỗ trợ LDAC âm thanh chất lượng cao không dây, thời lượng pin ấn tượng lên đến 24 giờ.",
+    "price": 5990000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 44,
+    "name": "Tai nghe Gaming HyperX Cloud III",
+    "description": "Tai nghe chơi game chụp tai chuyên nghiệp HyperX Cloud III. Thiết kế khung nhôm siêu bền, đệm tai mút hoạt tính bọc da mềm mại đem lại cảm giác đeo cực kỳ êm ái. Micro thu âm rõ ràng khử tiếng ồn hiệu quả, hỗ trợ công nghệ âm thanh vòm DTS Headphone:X Spatial Audio.",
+    "price": 2190000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 45,
+    "name": "AirPods 3 Lightning Charge",
+    "description": "Tai nghe True Wireless Apple AirPods thế hệ thứ 3 với hộp sạc cổng Lightning. Thiết kế tai nghe công thái học mới mẻ không núm cao su đeo cực kỳ thoải mái thoáng tai, hỗ trợ công nghệ Âm thanh không gian Spatial Audio, kháng nước IPX4 tập thể thao tốt.",
+    "price": 4290000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 46,
+    "name": "Tai nghe không dây JBL Tune 520BT",
+    "description": "Tai nghe chụp tai Bluetooth giá rẻ chất lượng cao JBL Tune 520BT. Trang bị công nghệ âm thanh JBL Pure Bass Sound đặc trưng cho dải trầm mạnh mẽ uy lực, thời lượng pin sử dụng cực khủng lên tới 57 giờ liên tục, hỗ trợ sạc nhanh cổng Type-C.",
+    "price": 1290000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 47,
+    "name": "Tai nghe Marshall Major IV",
+    "description": "Tai nghe chụp tai không dây phong cách retro cổ điển sang trọng Marshall Major IV. Khả năng phát nhạc liên tục kỷ lục lên tới 80 giờ, hỗ trợ công nghệ sạc không dây tiện lợi, chất âm chi tiết mộc mạc đặc trưng của Marshall thích hợp nghe nhạc Acoustic, Rock.",
+    "price": 3990000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 48,
+    "name": "Tai nghe Sennheiser Momentum True Wireless 4",
+    "description": "Tai nghe không dây hi-end cao cấp nhất của Sennheiser. Sở hữu công nghệ kết nối Auracast tương lai, hệ thống chống ồn thích ứng thế hệ mới, chất âm audiophile chi tiết trung thực đỉnh cao, thiết kế sang trọng mạ kim loại cao cấp.",
+    "price": 8490000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 49,
+    "name": "Tai nghe True Wireless Soundpeats Clear",
+    "description": "Tai nghe True Wireless giá rẻ thiết kế trong suốt cyberpunk độc đáo Soundpeats Clear. Driver 12mm mang lại âm thanh sống động, kết nối Bluetooth 5.3 nhanh chóng ổn định, thời lượng pin nghe nhạc liên tục 7 giờ, tổng 40 giờ kèm hộp sạc.",
+    "price": 590000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 50,
+    "name": "Tai nghe Bluetooth Havit TW967",
+    "description": "Tai nghe bluetooth True Wireless siêu rẻ Havit TW967. Thiết kế hạt đậu siêu nhỏ gọn, đeo khít tai cách âm thụ động tốt, điều khiển cảm ứng thông minh, âm thanh ấm áp thích hợp nghe nhạc giải trí cơ bản, thời lượng pin 4 tiếng liên tục.",
+    "price": 290000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 51,
+    "name": "Tai nghe Gaming Razer BlackShark V2 X",
+    "description": "Tai nghe chơi game chụp tai Esports Razer BlackShark V2 X. Trang bị driver âm thanh Razer TriForce 50mm chia làm 3 dải âm rõ ràng, micro cardioid HyperClear bắt giọng rõ và lọc ồn tốt, siêu nhẹ chỉ 240g, đệm tai mút hoạt tính êm ái.",
+    "price": 1390000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 52,
+    "name": "Tai nghe thể thao Sony WI-C100",
+    "description": "Tai nghe bluetooth đeo cổ (Neckband) thể thao Sony WI-C100. Thiết kế vòng cổ silicon dẻo dai nhẹ nhàng, thời lượng pin cực trâu lên tới 25 giờ sử dụng, chuẩn kháng nước kháng mồ hôi IPX4 chuyên dùng cho chạy bộ tập gym, hỗ trợ tùy chỉnh EQ qua app.",
+    "price": 450000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 53,
+    "name": "Tai nghe True Wireless JBL Wave Beam",
+    "description": "Tai nghe không dây JBL Wave Beam. Công nghệ âm thanh sâu JBL Deep Bass Sound, khả năng chống nước bụi chuẩn IP54 của tai nghe và IPX2 của hộp sạc, thời lượng pin lớn 32 tiếng (8 tiếng tai nghe + 24 tiếng hộp sạc), hỗ trợ sạc nhanh tiện lợi.",
+    "price": 1490000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 54,
+    "name": "Tai nghe chuyên nghiệp Sennheiser HD 599",
+    "description": "Tai nghe chụp tai có dây chuyên dụng dạng Open-Back Sennheiser HD 599. Thiết kế chụp tai lớn đệm nhung cao cấp đeo siêu thoải mái, chất âm phẳng rộng mở cực kỳ tự nhiên chi tiết thích hợp cho người nghe nhạc khó tính hoặc biên tập âm thanh tại nhà.",
+    "price": 4990000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 55,
+    "name": "Tai nghe Gaming Corsair HS55 Stereo",
+    "description": "Tai nghe chụp tai chơi game Corsair HS55 Stereo. Thiết kế siêu nhẹ chỉ 273g đem lại sự thoải mái tối đa, đệm tai giả da bọc cao su mềm mại, màng loa neodymium 50mm chất lượng cao tái tạo âm thanh game chi tiết, micro gập tắt tiếng tiện lợi.",
+    "price": 1190000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 56,
+    "name": "Tai nghe kiểm âm Shure SE215",
+    "description": "Tai nghe nhét tai (In-ear) kiểm âm có dây chuyên nghiệp Shure SE215. Thiết kế đeo ngược qua vành tai chống rơi rớt cách âm cực tốt giảm ồn môi trường đến 37dB, driver Dynamic cho dải bass dày ấm, cáp kết nối tháo rời đầu nối MMCX bền bỉ.",
+    "price": 2690000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 57,
+    "name": "Tai nghe Beats Studio Pro Wireless",
+    "description": "Tai nghe chụp tai không dây chống ồn chủ động cao cấp Beats Studio Pro từ Apple. Hỗ trợ giải mã âm thanh lossless chất lượng cao qua cổng USB-C, chống ồn ANC thích ứng thông minh và xuyên âm, tương thích hoàn hảo cả Apple và Android.",
+    "price": 7990000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 58,
+    "name": "Tai nghe không dây JBL Tour Pro 2",
+    "description": "Tai nghe True Wireless cao cấp JBL Tour Pro 2. Đột phá công nghệ với màn hình cảm ứng LCD thông minh ngay trên hộp sạc giúp điều khiển nhạc, cuộc gọi và xem thông báo tiện lợi, công nghệ chống ồn thích ứng ANC, 6 micro đàm thoại rõ nét.",
+    "price": 5190000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 59,
+    "name": "Tai nghe Soundpeats Capsule3 Pro",
+    "description": "Tai nghe không dây True Wireless Soundpeats Capsule3 Pro. Trang bị công nghệ chống ồn chủ động lai ANC lên tới 43dB, đạt chuẩn âm thanh chất lượng cao Hi-Res Audio nhờ codec giải mã LDAC, thời lượng pin tổng đạt 52 giờ nghe nhạc cực lâu.",
+    "price": 1490000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 60,
+    "name": "Tai nghe chụp tai Sony MDR-ZX110AP",
+    "description": "Tai nghe chụp tai có dây giá rẻ Sony MDR-ZX110AP. Trang bị driver dynamic 30mm cho chất lượng âm thanh cân bằng trong trẻo, thiết kế chụp tai gấp gọn xoay tiện lợi cất giữ trong balo, tích hợp micro và nút bấm điều khiển cuộc gọi trên cáp.",
+    "price": 350000,
+    "category": "Tai nghe",
+    "category_id": 3
+  },
+  {
+    "id": 61,
+    "name": "iPad Air M2 11 inch",
+    "description": "Máy tính bảng Apple iPad Air trang bị vi xử lý Apple M2 siêu mạnh mẽ, màn hình Liquid Retina 11 inch sắc nét hỗ trợ bút Apple Pencil Pro. Thiết kế siêu mỏng nhẹ, nhiều màu sắc cá tính. Phù hợp cho học tập, vẽ tranh thiết kế đồ họa và giải trí di động.",
+    "price": 16990000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 62,
+    "name": "Samsung Galaxy Tab S9 FE",
+    "description": "Máy tính bảng tầm trung Samsung Galaxy Tab S9 FE, màn hình rộng 10.9 inch mượt mà 90Hz. Đi kèm sẵn bút S-Pen đa năng chống nước trong hộp. Thiết kế kim loại nguyên khối sang trọng, hiệu năng bền bỉ đáp ứng tốt nhu cầu học tập trực tuyến và vẽ phác thảo.",
+    "price": 9990000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 63,
+    "name": "iPad Pro M4 11 inch",
+    "description": "Máy tính bảng cao cấp nhất Apple iPad Pro 11 inch, thế hệ trang bị chip Apple M4 đột phá cho hiệu năng vô địch và hỗ trợ AI cực mạnh. Màn hình Ultra Retina XDR sử dụng công nghệ Tandem OLED đỉnh cao cho độ sáng và độ tương phản xuất sắc, siêu mỏng nhẹ khó tin.",
+    "price": 28990000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 64,
+    "name": "Xiaomi Pad 6",
+    "description": "Máy tính bảng tầm trung đáng mua nhất Xiaomi Pad 6. Sở hữu chip xử lý Snapdragon 870 mạnh mẽ, màn hình lớn 11 inch IPS độ phân giải 2.8K, tần số quét siêu mượt 144Hz. Loa ngoài Stereo công nghệ Dolby Atmos, vỏ kim loại sang trọng siêu mỏng.",
+    "price": 8490000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 65,
+    "name": "iPad 10.2 inch Gen 9 Wifi 64GB",
+    "description": "Máy tính bảng giá rẻ phổ biến nhất Apple iPad Gen 9. Màn hình Retina 10.2 inch rõ nét tích hợp cảm biến vân tay Touch ID cổ điển ở nút Home, chip xử lý A13 Bionic tối ưu mượt mà tốt cho các nhu cầu học online, giải trí và làm việc cơ bản.",
+    "price": 7490000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 66,
+    "name": "iPad 10.9 inch Gen 10 Wifi 64GB",
+    "description": "Máy tính bảng Apple iPad thế hệ thứ 10. Thiết kế viền màn hình mỏng vuông vức hiện đại, loại bỏ nút Home vật lý, màn hình lớn Liquid Retina 10.9 inch sắc nét, sử dụng cổng sạc thế hệ mới USB-C tiện dụng, đa dạng tùy chọn màu sắc cá tính.",
+    "price": 10990000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 67,
+    "name": "Samsung Galaxy Tab S9 Ultra",
+    "description": "Máy tính bảng Android cao cấp lớn nhất Samsung Galaxy Tab S9 Ultra. Màn hình cực khủng kích thước 14.6 inch Dynamic AMOLED 2X hiển thị tuyệt đẹp, khả năng kháng nước bụi bền bỉ IP68 của cả máy và bút S-Pen đi kèm, vi xử lý Snapdragon 8 Gen 2.",
+    "price": 28990000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 68,
+    "name": "Máy tính bảng Lenovo Tab M11",
+    "description": "Máy tính bảng phổ thông học tập làm việc Lenovo Tab M11. Đi kèm sẵn bút viết cảm ứng tiện lợi, màn hình hiển thị IPS LCD 11 inch sắc nét tần số quét mượt mà 90Hz, trang bị hệ thống âm thanh 4 loa công nghệ Dolby Atmos sống động.",
+    "price": 4990000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 69,
+    "name": "Huawei MatePad 11.5 inch",
+    "description": "Máy tính bảng học tập và làm việc văn phòng Huawei MatePad 11.5. Thiết kế kim loại nguyên khối thanh lịch, màn hình tràn viền IPS độ phân giải cao tần số quét 120Hz mượt mà, hỗ trợ phụ kiện bàn phím rời biến tablet thành laptop mini tiện lợi.",
+    "price": 6990000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 70,
+    "name": "iPad mini 6 Wifi 64GB",
+    "description": "Máy tính bảng siêu nhỏ gọn Apple iPad mini thế hệ thứ 6. Màn hình Liquid Retina kích thước 8.3 inch vừa vặn trong lòng bàn tay hoặc túi xách, vi xử lý A15 Bionic mạnh mẽ xử lý đồ họa tốt, hỗ trợ bút cảm ứng Apple Pencil 2 tiện lợi vẽ viết.",
+    "price": 12990000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 71,
+    "name": "Samsung Galaxy Tab A9+ Wifi",
+    "description": "Máy tính bảng gia đình màn hình lớn Samsung Galaxy Tab A9 Plus. Màn hình rộng 11 inch tần số quét mượt mà 90Hz, hệ thống 4 loa âm thanh vòm sống động, hỗ trợ giao diện đa nhiệm Samsung DeX giúp làm việc học tập chuyên nghiệp như PC.",
+    "price": 5490000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 72,
+    "name": "Xiaomi Redmi Pad SE 6GB/128GB",
+    "description": "Máy tính bảng giá rẻ chất lượng tốt Xiaomi Redmi Pad SE. Thiết kế vỏ kim loại nguyên khối nguyên bản, màn hình FHD+ kích thước 11 inch tần số quét mượt mà 90Hz đạt chứng nhận bảo vệ mắt khỏi ánh sáng xanh, dung lượng pin khủng 8000mAh.",
+    "price": 4290000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 73,
+    "name": "iPad Pro M2 12.9 inch Wifi 128GB",
+    "description": "Siêu phẩm máy tính bảng thế hệ cũ Apple iPad Pro 12.9 inch chip M2. Màn hình Liquid Retina XDR công nghệ đèn nền Mini-LED siêu sáng độ phân giải siêu cao chuyên nghiệp cho đồ họa, hỗ trợ kết nối Wifi 6E siêu tốc, bảo mật khuôn mặt Face ID.",
+    "price": 29990000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 74,
+    "name": "Máy tính bảng Lenovo Tab P12",
+    "description": "Máy tính bảng giải trí và học tập Lenovo Tab P12. Màn hình siêu lớn kích thước 12.7 inch độ phân giải cực nét 3K sắc mịn, đi kèm bút cảm ứng Lenovo Tab Pen Plus hỗ trợ ghi chú vẽ phác thảo nhanh chóng, hệ thống âm thanh 4 loa JBL cao cấp.",
+    "price": 9990000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 75,
+    "name": "Máy đọc sách Kindle Paperwhite 5 16GB",
+    "description": "Máy đọc sách chuyên dụng Amazon Kindle Paperwhite thế hệ 5. Màn hình E-ink lớn kích thước 6.8 inch chống phản chiếu ánh sáng mặt trời hoàn toàn đọc sách như giấy thật, tích hợp đèn nền điều chỉnh tông màu ấm bảo vệ mắt khi đọc đêm, chuẩn chống nước IPX8.",
+    "price": 3990000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 76,
+    "name": "Huawei MatePad Pro 13.2 inch",
+    "description": "Máy tính bảng cao cấp mỏng nhẹ nhất thế giới Huawei MatePad Pro 13.2. Trang bị màn hình dẻo Flexible OLED siêu sắc nét tràn viền mỏng vô cực, sạc nhanh công suất lớn 88W, hiệu năng đỉnh cao xử lý đồ họa mượt mà ngang laptop văn phòng.",
+    "price": 21990000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 77,
+    "name": "Máy tính bảng Masstel Tab 10A",
+    "description": "Máy tính bảng giá siêu rẻ thương hiệu Việt Masstel Tab 10A. Màn hình hiển thị 10.1 inch IPS rõ nét, hỗ trợ kết nối mạng di động 4G LTE nghe gọi nhắn tin và lắp SIM học online tiện lợi, lựa chọn giá rẻ phù hợp cho học sinh nhỏ tuổi học tập.",
+    "price": 2490000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 78,
+    "name": "Samsung Galaxy Tab S9 Wifi",
+    "description": "Máy tính bảng cao cấp Samsung Galaxy Tab S9. Trang bị vi xử lý Qualcomm Snapdragon 8 Gen 2 cực mạnh chơi game mượt mà, màn hình 11 inch Dynamic AMOLED 2X sắc nét rực rỡ, khả năng kháng nước bụi IP68 bền bỉ tiện lợi sử dụng nhiều điều kiện.",
+    "price": 18990000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 79,
+    "name": "Máy tính bảng Oppo Pad Neo Wifi",
+    "description": "Máy tính bảng Oppo Pad Neo thiết kế độc đáo. Trang bị màn hình kích thước 11.4 inch độ phân giải cao 2.4K với tỷ lệ hiển thị đặc biệt 7:5 tối ưu tốt nhất cho trải nghiệm đọc văn bản và lướt web học tập, pin 8000mAh kèm sạc nhanh 33W.",
+    "price": 6990000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 80,
+    "name": "Máy đọc sách Kindle Oasis 3 8GB",
+    "description": "Máy đọc sách cao cấp nhất Amazon Kindle Oasis thế hệ thứ 3. Thiết kế công thái học bất đối xứng sang trọng vỏ kim loại nhôm nguyên khối bền đẹp, có phím bấm chuyển trang vật lý tiện dụng, màn hình E-ink 7 inch đèn nền tự động điều chỉnh tông màu.",
+    "price": 6490000,
+    "category": "Tablet",
+    "category_id": 4
+  },
+  {
+    "id": 81,
+    "name": "Chuột Logitech MX Master 3S",
+    "description": "Chuột không dây công thái học cao cấp Logitech MX Master 3S. Cảm biến Darkfield 8000 DPI siêu nhạy trên mọi bề mặt kể cả mặt kính. Bánh xe cuộn MagSpeed siêu nhanh bằng thép không gỉ, nhấp chuột silent cực êm ái, kết nối tối đa 3 thiết bị qua Bluetooth hoặc Logi Bolt.",
+    "price": 2490000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 82,
+    "name": "Bàn phím cơ Keychron K2",
+    "description": "Bàn phím cơ không dây Keychron K2 Phiên bản 2, thiết kế layout 75% gọn gàng 84 phím. Trang bị switch Gateron bền bỉ, hỗ trợ kết nối Bluetooth 5.1 cùng lúc 3 thiết bị và kết nối cáp USB-C. Hỗ trợ hệ điều hành macOS/Windows hoàn hảo, hệ thống đèn nền LED RGB.",
+    "price": 1890000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 83,
+    "name": "Sạc dự phòng Anker 20000mAh",
+    "description": "Pin sạc dự phòng dung lượng lớn Anker PowerCore 20000mAh. Hỗ trợ sạc nhanh chuẩn PowerIQ công suất sạc lên tới 20W USB-C PD, sạc an toàn chống quá nhiệt và cháy nổ. Thiết kế chắc chắn, chống trầy xước, sạc đầy nhiều lần cho các thiết bị điện thoại, máy tính bảng.",
+    "price": 890000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 84,
+    "name": "Cáp sạc USB-C to Lightning Apple",
+    "description": "Cáp sạc chính hãng Apple USB-C sang Lightning dài 1 mét. Chất liệu vỏ nhựa dẻo dai bền bỉ, hỗ trợ sạc nhanh Power Delivery cho các dòng iPhone 8 trở lên và iPad cổng Lightning, truyền tải dữ liệu nhanh chóng an toàn ổn định giữa máy tính và điện thoại.",
+    "price": 590000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 85,
+    "name": "Đế tản nhiệt Cooler Master",
+    "description": "Đế tản nhiệt làm mát cho laptop Cooler Master. Trang bị quạt tản nhiệt lớn đường kính 140mm vận hành êm ái, mặt lưới kim loại tản nhiệt tối ưu, hỗ trợ điều chỉnh độ nghiêng độ cao nhiều nấc giúp bảo vệ cột sống cổ, tích hợp đèn LED màu xanh mát mắt.",
+    "price": 390000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 86,
+    "name": "Router Wifi 6 TP-Link Archer AX10",
+    "description": "Thiết bị phát sóng wifi thế hệ thứ 6 TP-Link Archer AX10. Tốc độ kết nối cực nhanh lên tới 1.5 Gbps băng tần kép, trang bị công nghệ OFDMA và MU-MIMO cho phép kết nối ổn định đồng thời hàng chục thiết bị thông minh trong gia đình mà không bị trễ, 4 ăng-ten ngoài độ nhạy cao phủ sóng rộng.",
+    "price": 1190000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 87,
+    "name": "Chuột không dây Logitech Pebble M350",
+    "description": "Chuột văn phòng không dây silent cực nhẹ Logitech Pebble M350. Thiết kế dáng mỏng dẹt tối giản thời trang, bấm chuột êm ái không tạo tiếng ồn, kết nối linh hoạt qua cả đầu thu USB hoặc Bluetooth tiện lợi, sử dụng pin AA tiện dụng.",
+    "price": 490000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 88,
+    "name": "Bàn phím cơ DareU EK87 Black",
+    "description": "Bàn phím cơ chơi game giá rẻ bán chạy DareU EK87. Thiết kế layout TKL gọn gàng 87 phím lược bỏ phím số phụ, trang bị switch cơ học D-Switch độc quyền chịu lực nhấn tốt độ bền 50 triệu lần bấm, hệ thống đèn LED phím nhiều màu rực rỡ.",
+    "price": 590000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 89,
+    "name": "Chuột Gaming Logitech G102 Gen2 Lightsync",
+    "description": "Chuột chơi game có dây quốc dân giá rẻ Logitech G102 thế hệ 2. Trang bị mắt đọc gaming nhạy bén điều chỉnh DPI từ 200 đến 8000, thiết kế phím bấm cơ học phản hồi nhanh nảy tay, đèn nền LED RGB Lightsync tùy biến 16.8 triệu màu rực rỡ.",
+    "price": 390000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 90,
+    "name": "Hub chuyển đổi Ugreen USB-C 5 trong 1",
+    "description": "Bộ chuyển đổi đa năng (Adapter Hub) từ cổng USB-C sang các cổng kết nối phổ thông Ugreen. Bao gồm: 1 cổng HDMI hỗ trợ độ phân giải sắc nét 4K 30Hz, 3 cổng USB 3.0 tốc độ truyền dữ liệu nhanh, và 1 cổng sạc Type-C Power Delivery hỗ trợ sạc ngược lên tới 100W.",
+    "price": 450000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 91,
+    "name": "Củ sạc nhanh Anker Nano II 65W GaN",
+    "description": "Cốc sạc siêu nhanh công suất cao Anker Nano II sử dụng công nghệ vật liệu bán dẫn GaN thế hệ mới giúp giảm đáng kể kích thước củ sạc nhưng vẫn duy trì công suất sạc lớn 65W, sạc an toàn sạc được cho cả laptop Macbook, máy tính bảng và điện thoại.",
+    "price": 790000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 92,
+    "name": "Chuột Gaming Asus ROG Gladius III Wireless",
+    "description": "Chuột chơi game không dây cao cấp chuyên game bắn súng Asus ROG Gladius III. Hỗ trợ 3 chế độ kết nối linh hoạt (cáp, bluetooth, 2.4Ghz), cảm biến quang học đỉnh cao 19000 DPI siêu chính xác, thiết kế hotswap switch chuột dễ dàng tự thay thế tại nhà.",
+    "price": 1890000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 93,
+    "name": "Bàn phím cơ Razer BlackWidow V4 Pro",
+    "description": "Bàn phím cơ chơi game cao cấp hàng đầu Razer BlackWidow V4 Pro. Trang bị switch cơ học Razer độc quyền cho cảm giác gõ cực nảy phản hồi siêu tốc, phím điều khiển media và núm xoay đa năng bằng kim loại, dải LED RGB viền cạnh bàn phím cực đẹp.",
+    "price": 5490000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 94,
+    "name": "Cáp sạc Baseus USB-C to USB-C 100W",
+    "description": "Cáp sạc nhanh công suất lớn USB-C sang USB-C thương hiệu Baseus dài 2 mét. Thân cáp bọc sợi nylon dù siêu bền chống đứt gãy gập, tích hợp chip kiểm soát dòng điện an toàn và màn hình LED hiển thị công suất sạc thực tế tiện dụng theo dõi.",
+    "price": 150000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 95,
+    "name": "Sạc dự phòng Shargeek Storm 2 25600mAh",
+    "description": "Pin sạc dự phòng cao cấp thiết kế trong suốt phong cách Cyberpunk độc lạ Shargeek Storm 2. Dung lượng pin lớn 25600mAh đạt chuẩn đi máy bay, trang bị màn hình màu IPS thông minh hiển thị dòng điện, điện áp, nhiệt độ chi tiết, công suất sạc PD 100W.",
+    "price": 4990000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 96,
+    "name": "Bàn di chuột lớn Corsair MM300 Pro Extended",
+    "description": "Lót chuột cỡ lớn chuyên game Corsair MM300 Pro. Kích thước siêu rộng 930mm x 300mm đặt vừa cả bàn phím và chuột, độ dày 3mm êm tay, bề mặt dệt tối ưu mắt đọc chuột cao cấp, chống thấm nước, viền được bo chỉ chắc chắn chống bong tróc.",
+    "price": 590000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 97,
+    "name": "Giá đỡ Laptop hợp kim nhôm tản nhiệt",
+    "description": "Đế đỡ Laptop nhôm cao cấp thiết kế gấp gọn tiện lợi mang đi. Chất liệu hợp kim nhôm dày chắc chịu lực tốt, đệm cao su silicon chống trầy xước và chống trượt máy, hỗ trợ nâng cao máy tạo góc nghiêng công thái học 6 mức độ giúp bảo vệ cột sống.",
+    "price": 190000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 98,
+    "name": "Bút cảm ứng Apple Pencil 2",
+    "description": "Bút cảm ứng viết vẽ chuyên nghiệp chính hãng Apple dành cho iPad Pro / iPad Air. Hỗ trợ sạc không dây từ tính tiện lợi khi hít vào cạnh máy iPad, cảm biến lực nhấn và độ nghiêng hoàn hảo mang lại cảm giác vẽ phác thảo vẽ tranh như bút thật trên giấy.",
+    "price": 2990000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 99,
+    "name": "Bàn phím không dây Logitech MX Keys S",
+    "description": "Bàn phím văn phòng cao cấp không dây thế hệ mới Logitech MX Keys S. Thiết kế phím lõm công thái học ôm trọn đầu ngón tay gõ phím cực êm nhẹ không ồn, đèn nền thông minh tự phát sáng khi đưa tay lại gần và tắt khi rời đi, sạc pin qua cổng USB-C.",
+    "price": 2690000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 100,
+    "name": "Tay cầm chơi game Sony DualSense Wireless",
+    "description": "Tay cầm chơi game không dây chính hãng Sony DualSense dành cho máy chơi game PS5 và PC điện thoại. Tích hợp công nghệ rung phản hồi xúc giác chân thực từng chi tiết (Haptic Feedback) và cò bấm thích ứng lực nhấn (Adaptive Triggers) cực đỉnh.",
+    "price": 1690000,
+    "category": "Phụ kiện",
+    "category_id": 5
+  },
+  {
+    "id": 101,
+    "name": "Màn hình Dell UltraSharp U2723QE",
+    "description": "Màn hình chuyên nghiệp Dell UltraSharp 27 inch độ phân giải sắc nét 4K UHD. Công nghệ tấm nền IPS Black đột phá cho độ tương phản vượt trội 2000:1 và màu đen sâu. Hỗ trợ cổng kết nối USB-C sạc ngược lên tới 90W, cổng LAN RJ45, chuẩn màu sRGB và DCI-P3 98% chuyên đồ họa.",
+    "price": 12990000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 102,
+    "name": "Màn hình LG 27GP850-B Gaming",
+    "description": "Màn hình chuyên game LG UltraGear 27 inch QHD, trang bị tấm nền Nano IPS cực đẹp góc nhìn rộng. Tần số quét siêu nhanh 165Hz (ép xung lên tới 180Hz) cùng thời gian phản hồi siêu tốc 1ms GtG. Tương thích NVIDIA G-Sync và AMD FreeSync Premium mang lại trải nghiệm mượt mà không xé hình.",
+    "price": 8990000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 103,
+    "name": "Màn hình ASUS ROG Strix XG27AQ",
+    "description": "Màn hình chơi game chuyên nghiệp ASUS ROG Strix 27 inch Fast IPS WQHD (2560x1440). Tần số quét cực cao 170Hz cùng thời gian phản hồi siêu tốc 1ms, độ chuẩn màu sắc rộng 130% sRGB và hỗ trợ chuẩn HDR400. Công nghệ chống xé hình NVIDIA G-Sync Compatible.",
+    "price": 9990000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 104,
+    "name": "Màn hình Samsung LS24C310",
+    "description": "Màn hình văn phòng bình dân Samsung 24 inch Full HD IPS góc nhìn rộng. Thiết kế 3 cạnh không viền thời trang, tần số quét 75Hz mượt mà, tích hợp chế độ bảo vệ mắt chống nhấp nháy màn hình và hạn chế ánh sáng xanh Eye Saver Mode.",
+    "price": 2490000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 105,
+    "name": "Màn hình Dell SE2422H 24 inch",
+    "description": "Màn hình văn phòng Dell SE2422H kích thước 24 inch độ phân giải Full HD. Tấm nền VA cho độ tương phản cao sắc nét, tần số quét 75Hz, kết nối cổng HDMI/VGA truyền thống, chân đế nhỏ gọn giúp bàn làm việc rộng rãi ngăn nắp.",
+    "price": 2690000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 106,
+    "name": "Màn hình LG 24MP400-B 24 inch",
+    "description": "Màn hình vi tính giá rẻ LG 24MP400-B kích thước 23.8 inch sử dụng tấm nền cao cấp IPS Full HD góc nhìn rộng rõ nét, thiết kế 3 cạnh viền siêu mỏng hiện đại, tích hợp công nghệ chống xé hình AMD FreeSync phù hợp làm việc văn phòng và giải trí.",
+    "price": 2190000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 107,
+    "name": "Màn hình ASUS VY249HE 24 inch",
+    "description": "Màn hình văn phòng Asus VY249HE kích thước 23.8 inch IPS Full HD. Tần số quét mượt mà 75Hz, nổi bật với công nghệ kháng khuẩn được xử lý đặc biệt trên viền màn hình và các phím bấm, tính năng EyeCare lọc ánh sáng xanh bảo vệ mắt tối đa.",
+    "price": 2590000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 108,
+    "name": "Màn hình ViewSonic VA2201-H",
+    "description": "Màn hình vi tính giá siêu rẻ tốt nhất ViewSonic VA2201-H kích thước 21.5 inch Full HD sắc nét. Thiết kế nhỏ gọn tiết kiệm tối đa không gian diện tích đặt trên bàn học làm việc, phù hợp trang bị cho hệ thống camera giám sát hoặc kế toán văn phòng.",
+    "price": 1690000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 109,
+    "name": "Màn hình Samsung Odyssey G5 32 inch Cong",
+    "description": "Màn hình chơi game cong cao cấp Samsung Odyssey G5 kích thước lớn 32 inch. Thiết kế độ cong lý tưởng 1000R ôm trọn tầm mắt, độ phân giải sắc nét 2K WQHD, tần số quét siêu tốc 144Hz, thời gian phản hồi 1ms mang lại trải nghiệm game hành động mượt mà.",
+    "price": 7990000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 110,
+    "name": "Màn hình Dell UltraSharp U2424H",
+    "description": "Màn hình chuyên đồ họa thế hệ mới Dell UltraSharp U2424H kích thước 23.8 inch IPS Full HD. Tần số quét cải tiến lên tới 120Hz siêu mượt mà bảo vệ mắt, độ chuẩn màu sắc cực cao đạt 100% sRGB và 85% DCI-P3 chuyên làm đồ họa photoshop thiết kế ảnh.",
+    "price": 6190000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 111,
+    "name": "Màn hình LG 34WP65G-B UltraWide 34 inch",
+    "description": "Màn hình rộng tỉ lệ đặc biệt 21:9 LG 34WP65G-B kích thước lớn 34 inch IPS Full HD+ sắc nét. Tăng 33% diện tích hiển thị chiều ngang hỗ trợ mở nhiều cửa sổ làm việc đa nhiệm dễ dàng, hỗ trợ chuẩn hình ảnh HDR10 và kết nối cổng Type-C hiện đại.",
+    "price": 7990000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 112,
+    "name": "Màn hình Gigabyte G24F 2 Gaming 24 inch",
+    "description": "Màn hình chơi game giá rẻ bán chạy nhất Gigabyte G24F 2. Màn hình Fast IPS kích thước 23.8 inch Full HD, tần số quét siêu nhanh 165Hz (ép xung lên tới 180Hz) mượt mà không bóng mờ, độ phủ màu chuẩn chỉnh 95% DCI-P3 cho màu game rực rỡ.",
+    "price": 3490000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 113,
+    "name": "Màn hình Asus ProArt PA278QV 27 inch",
+    "description": "Màn hình chuyên thiết kế đồ họa đỉnh cao Asus ProArt PA278QV kích thước 27 inch độ phân giải sắc nét 2K WQHD IPS. Được cân chỉnh màu sắc chuyên nghiệp sẵn từ nhà máy đạt Delta E < 2 đảm bảo độ chính xác màu tuyệt đối, chân đế xoay dọc ngang linh hoạt.",
+    "price": 8290000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 114,
+    "name": "Màn hình thông minh Samsung Smart Monitor M8",
+    "description": "Màn hình đa năng thông minh Samsung M8 kích thước lớn 32 inch độ phân giải cao 4K UHD. Tích hợp sẵn hệ điều hành Tizen thông minh có kết nối wifi, cho phép sử dụng độc lập để duyệt web, xem phim Youtube, Netflix và họp trực tuyến bằng camera đi kèm không cần PC.",
+    "price": 13990000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 115,
+    "name": "Màn hình văn phòng MSI MP273A 27 inch",
+    "description": "Màn hình vi tính văn phòng làm việc lớn MSI MP273A kích thước 27 inch IPS Full HD. Tần số quét nâng cấp 100Hz mượt mà, tích hợp sẵn cặp loa ngoài tiện dụng đàm thoại hội họp trực tuyến, viền màn hình siêu mỏng hỗ trợ gắn giá treo tường VESA.",
+    "price": 3190000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 116,
+    "name": "Màn hình cong ViewSonic VX3218-PC-MHD",
+    "description": "Màn hình gaming màn hình lớn giá tốt ViewSonic VX3218. Thiết kế màn hình cong 1500R kích thước lớn 32 inch Full HD sắc nét, tần số quét cực nhanh 165Hz đem lại trải nghiệm game đua xe hành động mượt mà sắc sảo, tích hợp loa âm thanh kép.",
+    "price": 5490000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 117,
+    "name": "Màn hình di động Asus ZenScreen MB16AH",
+    "description": "Màn hình phụ di động mỏng nhẹ Asus ZenScreen MB16AH kích thước 15.6 inch IPS Full HD. Giải pháp mở rộng không gian hiển thị cho laptop khi đi công tác, kết nối truyền hình ảnh và nguồn điện tiện lợi qua cổng USB Type-C hoặc Micro-HDMI.",
+    "price": 4990000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 118,
+    "name": "Màn hình Dell Gaming G2724D 27 inch",
+    "description": "Màn hình chơi game 2K Dell G2724D kích thước 27 inch sử dụng công nghệ tấm nền Fast IPS độ phân giải QHD. Tần số quét cao 165Hz mượt mà, hỗ trợ độ chuẩn màu HDR400 rực rỡ sắc nét, chân đế công thái học nâng hạ điều chỉnh độ cao tiện lợi.",
+    "price": 6990000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 119,
+    "name": "Màn hình AOC 24B2XH 24 inch",
+    "description": "Màn hình máy tính văn phòng giá rẻ AOC 24B2XH kích thước 23.8 inch IPS Full HD. Thiết kế 3 cạnh viền siêu mỏng tối giản thời trang phù hợp setup văn phòng làm việc gọn gàng, trang bị công nghệ chống nhấp nháy Flicker-Free chống mỏi mắt.",
+    "price": 1990000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 120,
+    "name": "Màn hình cong dẻo Corsair Xeneon Flex 45 inch",
+    "description": "Siêu phẩm màn hình gaming uốn cong linh hoạt Corsair Xeneon Flex kích thước khổng lồ 45 inch OLED độ phân giải WQHD. Tần số quét siêu tốc 240Hz, điểm độc đáo là người dùng có thể tự uốn cong màn hình từ phẳng sang độ cong sâu 800R bằng tay vịn 2 bên.",
+    "price": 45990000,
+    "category": "Màn hình",
+    "category_id": 6
+  },
+  {
+    "id": 121,
+    "name": "Apple Watch Series 9 GPS 41mm",
+    "description": "Đồng hồ thông minh cao cấp Apple Watch Series 9 bản 41mm nhôm GPS. Trang bị vi xử lý Apple S9 SiP mạnh mẽ hơn, hỗ trợ tính năng Double Tap chạm ngón tay không chạm màn hình. Theo dõi chỉ số sức khỏe chi tiết: đo điện tâm đồ ECG, nồng độ oxy trong máu SpO2, theo dõi chu kỳ kinh nguyệt.",
+    "price": 9490000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 122,
+    "name": "Samsung Galaxy Watch 6 40mm",
+    "description": "Đồng hồ thông minh chạy hệ điều hành Wear OS của Samsung, phiên bản Galaxy Watch 6 kích thước mặt 40mm. Hỗ trợ phân tích thành phần cơ thể chi tiết (BIA), theo dõi chuyên sâu giấc ngủ, đo nhịp tim liên tục, cảnh báo té ngã. Màn hình AMOLED viền mỏng siêu sáng sắc nét.",
+    "price": 5990000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 123,
+    "name": "Đồng hồ Garmin Forerunner 55",
+    "description": "Đồng hồ GPS chạy bộ chuyên nghiệp Garmin Forerunner 55. Định vị vệ tinh độc lập GPS, GLONASS, Galileo chính xác. Hỗ trợ nhiều chế độ tập luyện, đo nhịp tim thế hệ mới ở cổ tay, gợi ý bài tập chạy bộ hàng ngày, thời lượng pin sử dụng cực trâu lên tới 14 ngày ở chế độ smartwatch.",
+    "price": 4890000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 124,
+    "name": "Xiaomi Redmi Watch 4",
+    "description": "Đồng hồ thông minh giá tốt Xiaomi Redmi Watch 4. Trang bị màn hình lớn kích thước 1.97 inch tấm nền AMOLED hiển thị sắc nét dưới nắng, khung viền hợp kim nhôm sang trọng thời trang, hỗ trợ định vị GPS độc lập, pin siêu bền bỉ lên tới 20 ngày sử dụng.",
+    "price": 2290000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 125,
+    "name": "Apple Watch SE 2023 GPS 40mm",
+    "description": "Phiên bản đồng hồ thông minh giá dễ tiếp cận Apple Watch SE 2023 cỡ 40mm vỏ nhôm GPS. Đầy đủ các tính năng cơ bản như nhận cuộc gọi thông báo, theo dõi giấc ngủ tập luyện thể thao, đo nhịp tim liên tục, tính năng cảnh báo va chạm tai nạn giao thông khẩn cấp.",
+    "price": 5990000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 126,
+    "name": "Garmin Forerunner 265 Music",
+    "description": "Đồng hồ thể thao chuyên chạy bộ và 3 môn phối hợp cao cấp Garmin Forerunner 265. Trang bị màn hình AMOLED cảm ứng rực rỡ siêu sáng, định vị GPS đa băng tần chính xác cao, tính năng lưu trữ phát nhạc offline không cần mang theo điện thoại khi chạy.",
+    "price": 11690000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 127,
+    "name": "Samsung Galaxy Watch 6 Classic 43mm",
+    "description": "Đồng hồ thông minh thiết kế cổ điển sang trọng Samsung Galaxy Watch 6 Classic. Sở hữu vòng xoay vật lý Bezel bằng thép không gỉ tiện lợi tinh tế, màn hình AMOLED sắc nét, đầy đủ tính năng đo huyết áp, đo điện tâm đồ ECG và phân tích cấu trúc cơ thể.",
+    "price": 8490000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 128,
+    "name": "Amazfit GTS 4 Mini",
+    "description": "Đồng hồ thông minh siêu mỏng nhẹ Amazfit GTS 4 Mini. Thiết kế thân máy mỏng chỉ 9.1mm thanh lịch đeo nhẹ tay, màn hình AMOLED sắc nét, tích hợp định vị vệ tinh GPS độc lập chính xác, theo dõi nhịp tim SpO2 liên tục, thời lượng pin lâu dài lên tới 15 ngày.",
+    "price": 1890000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 129,
+    "name": "Vòng đeo tay thông minh Xiaomi Band 8",
+    "description": "Vòng đeo tay theo dõi sức khỏe quốc dân Xiaomi Mi Band 8. Màn hình AMOLED 1.62 inch tần số quét mượt mà 60Hz hiển thị rõ nét, hỗ trợ hơn 150 chế độ tập luyện, theo dõi chỉ số nhịp tim giấc ngủ, sạc nhanh pin dùng bền bỉ liên tục đến 16 ngày.",
+    "price": 890000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 130,
+    "name": "Apple Watch Ultra 2 GPS + Cellular 49mm",
+    "description": "Đồng hồ thông minh thể thao chuyên nghiệp bền bỉ nhất Apple Watch Ultra thế hệ thứ 2. Vỏ chất liệu Titanium cấp hàng không siêu bền nhẹ kích thước mặt lớn 49mm, còi báo động khẩn cấp cứu hộ, GPS tần số kép chính xác cao, pin nâng cấp 36 tiếng.",
+    "price": 21990000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 131,
+    "name": "Garmin Fenix 7 Pro Sapphire Solar",
+    "description": "Đồng hồ thể thao sinh tồn phiêu lưu cao cấp Garmin Fenix 7 Pro. Trang bị kính cường lực Sapphire chống trầy xước tích hợp tấm pin sạc năng lượng mặt trời giúp nâng cao thời lượng pin sử dụng ngoài trời, đèn pin LED siêu sáng tích hợp trên thân máy.",
+    "price": 22490000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 132,
+    "name": "Huawei Watch GT 4 46mm dây cao su",
+    "description": "Đồng hồ thông minh thiết kế mặt số bát giác cổ điển nam tính Huawei Watch GT 4. Màn hình AMOLED sắc nét sắc sảo, thời lượng pin sử dụng cực trâu lên tới 14 ngày không cần sạc, theo dõi sức khỏe chi tiết nhịp tim SpO2 giấc ngủ TruSeen 5.5+.",
+    "price": 4990000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 133,
+    "name": "Amazfit GTR 4 cổ điển",
+    "description": "Đồng hồ thông minh nam Amazfit GTR 4 thiết kế mặt tròn cổ điển sang trọng. Định vị GPS băng tần kép công nghệ anten phân cực tròn bắt sóng vệ tinh chính xác nhất phân khúc, hơn 150 chế độ thể thao tự động nhận diện tập luyện, thời lượng pin 14 ngày.",
+    "price": 4290000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 134,
+    "name": "Vòng đeo tay thông minh Huawei Band 9",
+    "description": "Vòng đeo tay thông minh siêu mỏng nhẹ thời trang mới nhất Huawei Band 9. Trọng lượng siêu nhẹ chỉ 14g cho cảm giác đeo dễ chịu khi đi ngủ, màn hình chữ nhật AMOLED sắc nét, theo dõi giấc ngủ chuyên khoa học TruSleep 4.0, pin bền bỉ 14 ngày.",
+    "price": 990000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 135,
+    "name": "Apple Watch Series 9 LTE 45mm",
+    "description": "Đồng hồ thông minh Apple Watch Series 9 kích thước mặt lớn 45mm phiên bản hỗ trợ eSIM kết nối mạng LTE. Cho phép nghe gọi nhận tin nhắn đàm thoại độc lập không cần mang theo điện thoại bên cạnh khi chạy bộ dã ngoại, vỏ nhôm dây cao su.",
+    "price": 12490000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 136,
+    "name": "Samsung Galaxy Fit3 vỏ nhôm",
+    "description": "Vòng đeo tay thông minh màn hình lớn mới nhất Samsung Galaxy Fit3. Thiết kế vỏ nhôm nhám sang trọng bền bỉ, màn hình chữ nhật 1.6 inch rõ nét hiển thị nhiều thông tin sức khỏe tập luyện, tích hợp tính năng phát hiện té ngã khẩn cấp SOS an toàn.",
+    "price": 1290000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 137,
+    "name": "Đồng hồ định vị trẻ em MyKID Viettel",
+    "description": "Đồng hồ định vị GPS thông minh cho trẻ em MyKID chính hãng Viettel phát triển. Hỗ trợ gọi điện nghe gọi 2 chiều rõ ràng, camera chụp ảnh từ xa bí mật giúp phụ huynh theo dõi, định vị vị trí bé chính xác qua bản đồ số, thiết lập vùng an toàn cho bé.",
+    "price": 1490000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 138,
+    "name": "Đồng hồ Garmin Venu 3 GPS",
+    "description": "Đồng hồ thông minh theo dõi sức khỏe và phong cách sống cao cấp Garmin Venu 3. Tích hợp loa và micro hỗ trợ trả lời cuộc gọi trực tiếp từ cổ tay khi kết nối bluetooth, tính năng cá nhân hóa giấc ngủ Sleep Coach, theo dõi mức năng lượng Body Battery.",
+    "price": 12290000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 139,
+    "name": "Xiaomi Watch 2 chạy Wear OS",
+    "description": "Đồng hồ thông minh chạy hệ điều hành mở Wear OS Google của Xiaomi Watch 2. Sử dụng vi xử lý Snapdragon W5+ Gen 1 mạnh mẽ tiết kiệm pin, hỗ trợ kho ứng dụng phong phú Google Play cài đặt được nhiều ứng dụng, định vị GPS băng tần kép độc lập.",
+    "price": 4990000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 140,
+    "name": "Huawei Watch Fit 3 màn hình AMOLED",
+    "description": "Đồng hồ thông minh thiết kế mặt vuông thời trang siêu mỏng nhẹ Huawei Watch Fit 3. Màn hình lớn 1.82 inch tấm nền AMOLED hiển thị sắc nét rực rỡ độ sáng cao, tích hợp đo lượng calories tiêu thụ khoa học, hỗ trợ nghe gọi qua loa ngoài bluetooth.",
+    "price": 2790000,
+    "category": "Đồng hồ thông minh",
+    "category_id": 7
+  },
+  {
+    "id": 141,
+    "name": "Loa Marshall Acton III",
+    "description": "Loa Marshall Acton III. Cấu trúc âm thanh nổi Stereo cho dải âm cao trong trẻo, dải trung chi tiết và âm trầm ấm áp. Kết nối Bluetooth 5.2 thế hệ mới, điều chỉnh âm lượng/bass/treble bằng núm vặn cơ học.",
+    "price": 7490000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 142,
+    "name": "Loa di động JBL Charge 5",
+    "description": "Loa di động chống nước và chống bụi đạt chuẩn IP67 cực bền bỉ JBL Charge 5. Âm thanh thương hiệu JBL Pro Sound với loa woofer tối ưu riêng và loa tweeter độc lập cho âm bass sâu mạnh mẽ. Thời lượng pin dùng liên tục lên đến 20 tiếng, tích hợp cổng sạc USB làm pin dự phòng cho điện thoại.",
+    "price": 3790000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 143,
+    "name": "Micro Rode Wireless GO II",
+    "description": "Hệ thống micro không dây kênh đôi siêu nhỏ gọn Rode Wireless GO II bao gồm 1 bộ thu và 2 bộ phát. Thu âm chất lượng phát thanh chuyên nghiệp, tích hợp mic sẵn và cổng 3.5mm cho mic ngoài. Tầm thu phát không dây lên tới 200m ổn định. Phù hợp tuyệt vời cho làm vlog, livestream, quay phim chuyên nghiệp.",
+    "price": 6290000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 144,
+    "name": "Loa di động mini JBL Go 4",
+    "description": "Loa bluetooth di động siêu nhỏ gọn tiện lợi trong lòng bàn tay JBL Go 4. Thiết kế thời trang bọc vải nhiều màu sắc sinh động, trang bị công nghệ kháng nước kháng bụi chuẩn IP67, quai xách chắc chắn tiện mang theo dã ngoại du lịch, pin dùng 5 tiếng.",
+    "price": 990000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 145,
+    "name": "Loa Marshall Stanmore III",
+    "description": "Loa bluetooth nghe nhạc gia đình công suất lớn Marshall Stanmore III. Sở hữu công suất lớn lên tới 80W cho âm thanh ngập tràn phòng khách, dải âm cân bằng chi tiết đặc sắc, thiết kế vỏ da sang trọng phong cách vintage đặc trưng của hãng Marshall.",
+    "price": 11490000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 146,
+    "name": "Loa Harman Kardon Aura Studio 4",
+    "description": "Loa nghe nhạc gia đình thiết kế nghệ thuật độc đáo Harman Kardon Aura Studio 4. Thiết kế vòm thủy tinh trong suốt sang trọng, hệ thống đèn led nghệ thuật 5 chế độ ánh sáng gợn sóng huyền ảo, cấu trúc âm thanh đa hướng 360 độ bass trầm uy lực sâu lắng.",
+    "price": 6990000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 147,
+    "name": "Loa di động Sony SRS-XB100",
+    "description": "Loa di động bluetooth nhỏ gọn cầm tay cực nhẹ Sony SRS-XB100. Công nghệ âm thanh Extra Bass độc quyền tạo âm trầm đầy đặn hơn so với thân hình nhỏ bé, chuẩn kháng nước kháng bụi IP67 bền bỉ, thời lượng pin phát nhạc lâu dài lên đến 16 tiếng.",
+    "price": 1290000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 148,
+    "name": "Loa Bluetooth Bose SoundLink Flex",
+    "description": "Loa bluetooth di động cao cấp bền bỉ Bose SoundLink Flex. Độc đáo với khả năng nổi trên mặt nước khi rơi xuống hồ bơi, công nghệ cảm biến PositionIQ tự động tối ưu hóa âm thanh tùy theo hướng đặt loa nằm hay đứng, vỏ silicone chống trầy xước va đập tốt.",
+    "price": 3890000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 149,
+    "name": "Cặp loa kiểm âm Mackie CR3-X",
+    "description": "Cặp loa kiểm âm để bàn chuyên nghiệp giá tốt Mackie CR3-X. Bộ loa 2.0 công suất 50W lý tưởng phục vụ nhu cầu làm nhạc tại gia, dựng video Youtube, biên tập âm thanh cơ bản hoặc nghe nhạc chất lượng cao có độ trung thực chi tiết không méo tiếng.",
+    "price": 2990000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 150,
+    "name": "Hệ thống Soundbar JBL Bar 500",
+    "description": "Hệ thống loa thanh xem phim gia đình cao cấp JBL Bar 500 công suất khủng 590W 5.1 kênh. Bao gồm 1 loa thanh dài và 1 loa sub siêu trầm không dây bass lớn kích thước 10 inch đập cực sâu. Công nghệ âm thanh vòm Dolby Atmos sống động chuẩn rạp phim tại nhà.",
+    "price": 12990000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 151,
+    "name": "Micro thu âm không dây Boya BY-V20 Type-C",
+    "description": "Bộ micro cài áo không dây giá rẻ Boya BY-V20 bao gồm 1 bộ thu cắm trực tiếp cổng USB Type-C của điện thoại và 2 bộ phát micro cài áo nhỏ gọn. Phù hợp quay video tiktok, làm youtube vlog tiện lợi, lọc âm giảm ồn tốt tầm xa 50 mét.",
+    "price": 690000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 152,
+    "name": "Loa di động Marshall Willen siêu nhỏ",
+    "description": "Loa di động bluetooth nhỏ nhất trong gia đình loa Marshall Willen. Trọng lượng siêu nhẹ nằm gọn trong bàn tay, chuẩn kháng nước bụi IP67 bền bỉ, tích hợp dây đeo silicon đa năng phía sau tiện móc vào balo xe đạp, thời lượng pin 15 tiếng.",
+    "price": 2790000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 153,
+    "name": "Loa di động Harman Kardon Go + Play 3",
+    "description": "Loa di động nghe nhạc cao cấp thế hệ 3 Harman Kardon Go Play 3. Thiết kế quai xách bằng nhôm nguyên khối sang trọng, chất âm chi tiết mộc mạc đặc trưng từ hãng, 3 củ loa cho dải bass uy lực sâu đậm đà, kết nối sạc pin dùng liên tục 8 tiếng.",
+    "price": 7490000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 154,
+    "name": "Loa thanh Soundbar Samsung HW-Q600C",
+    "description": "Loa thanh xem phim nghe nhạc cao cấp Samsung HW-Q600C 3.1.2 kênh. Công suất âm thanh lớn 360W, hỗ trợ công nghệ âm thanh vòm 3D chân thực chuẩn Dolby Atmos và DTS:X không dây, tính năng đồng bộ âm thanh Q-Symphony độc quyền với tivi Samsung.",
+    "price": 4490000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 155,
+    "name": "Micro không dây cầm tay Excelvan K18V",
+    "description": "Bộ micro không dây cầm tay đa năng Excelvan K18V hỗ trợ kết nối bluetooth tiện lợi. Bộ sản phẩm bao gồm 1 micro cầm tay hát nhẹ và 1 bộ thu tín hiệu nhỏ gọn cắm cổng aux 3.5mm, chuyên dùng hát karaoke trên xe hơi ô tô hoặc loa kéo loa di động.",
+    "price": 990000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 156,
+    "name": "Loa dã ngoại JBL Boombox 3 công suất lớn",
+    "description": "Loa di động bluetooth khổng lồ chuyên tiệc tùng JBL Boombox 3. Thiết kế có tay xách kim loại bọc cao su chắc chắn chống trượt, loa 3 đường tiếng cho âm thanh chi tiết sắc sảo và âm bass đập siêu mạnh rung chuyển mặt đất, kháng nước IP67 pin dùng 24 tiếng.",
+    "price": 11990000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 157,
+    "name": "Loa vi tính cao cấp Microlab Solo 6C vỏ gỗ",
+    "description": "Cặp loa vi tính nghe nhạc 2.0 huyền thoại Microlab Solo 6C. Thiết kế vỏ thùng bằng gỗ MDF màu nâu sang trọng mang lại âm thanh trung thực ấm áp mộc mạc dải trung dày dặn, công suất lớn 100W RMS đi kèm remote điều khiển từ xa tiện dụng.",
+    "price": 3490000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 158,
+    "name": "Micro cài áo không dây Saramonic Blink 500 B2",
+    "description": "Hệ thống micro cài áo không dây chuyên nghiệp kênh đôi Saramonic Blink 500 B2 (1 RX + 2 TX). Thiết kế cực kỳ nhỏ gọn kẹp cổ áo dễ dàng bắt giọng thu âm to rõ lọc tạp âm thông minh, phù hợp tuyệt vời cho phỏng vấn quay phim hai người nói chuyện.",
+    "price": 2990000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 159,
+    "name": "Loa bluetooth di động Sony SRS-XE200",
+    "description": "Loa bluetooth di động thiết kế độc đáo hình lục lăng chống va đập Sony SRS-XE200. Trang bị bộ khuếch tán âm thanh dạng thẳng giúp âm thanh tỏa rộng xa hơn, màng loa X-Balanced tạo âm thanh mạnh mẽ ít méo tiếng, chuẩn chống nước bụi IP67.",
+    "price": 1990000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 160,
+    "name": "Bộ giải mã DAC/AMP di động FiiO KA13",
+    "description": "Bộ giải mã âm thanh DAC/AMP di động mini siêu nhỏ gọn FiiO KA13. Trang bị chip giải mã DAC kép cao cấp hỗ trợ nghe nhạc chất lượng cao Hi-Res Audio lossless sắc nét trên điện thoại máy tính, cổng cắm tai nghe 3.5mm single-ended và 4.4mm balanced.",
+    "price": 1290000,
+    "category": "Thiết bị âm thanh",
+    "category_id": 8
+  },
+  {
+    "id": 161,
+    "name": "Sách Đắc Nhân Tâm (Bìa Mềm)",
+    "description": "Cuốn sách nghệ thuật ứng xử hàng đầu mọi thời đại của tác giả Dale Carnegie, giúp bạn xây dựng mối quan hệ tốt đẹp và thành công trong cuộc sống.",
+    "price": 86000,
+    "category": "Sách",
+    "category_id": 9,
+    "author": "Dale Carnegie",
+    "publisher": "NXB Tổng Hợp TPHCM",
+    "isbn": "9786045880531"
+  },
+  {
+    "id": 162,
+    "name": "Sách Nhà Giả Kim",
+    "description": "Tác phẩm nổi tiếng của Paulo Coelho, câu chuyện về hành trình tìm kiếm vận mệnh của cậu bé chăn cừu Santiago, truyền cảm hứng sống và theo đuổi ước mơ.",
+    "price": 79000,
+    "category": "Sách",
+    "category_id": 9,
+    "author": "Paulo Coelho",
+    "publisher": "NXB Hội Nhà Văn",
+    "isbn": "9786049691024"
+  },
+  {
+    "id": 163,
+    "name": "Sách Lược Sử Thời Gian",
+    "description": "Cuốn sách khoa học phổ thông nổi tiếng của Stephen Hawking về vũ trụ học, vụ nổ Big Bang và lỗ đen, giải thích các khái niệm phức tạp một cách dễ hiểu.",
+    "price": 115000,
+    "category": "Sách",
+    "category_id": 9,
+    "author": "Stephen Hawking",
+    "publisher": "NXB Trẻ",
+    "isbn": "9786041113541"
+  },
+  {
+    "id": 164,
+    "name": "Áo Khoác Gió Thể Thao Adidas",
+    "description": "Áo khoác gió Adidas chính hãng chất liệu polyester cao cấp chống nước nhẹ, thiết kế năng động, thoáng khí, logo ba sọc nổi bật.",
+    "price": 1250000,
+    "category": "Thời trang",
+    "category_id": 10,
+    "size": "L",
+    "color": "Đen"
+  },
+  {
+    "id": 165,
+    "name": "Quần Jean Nam Levi's 501 Original",
+    "description": "Quần jean nam Levi's 501 chất liệu denim cotton 100% bền bỉ, kiểu dáng suông thẳng cổ điển, màu xanh chàm truyền thống dễ phối đồ.",
+    "price": 1950000,
+    "category": "Thời trang",
+    "category_id": 10,
+    "size": "32",
+    "color": "Xanh Indigo"
+  },
+  {
+    "id": 166,
+    "name": "Giày Chạy Bộ Nike Air Max Flyknit",
+    "description": "Giày chạy bộ cao cấp Nike Air Max với công nghệ dệt Flyknit ôm sát bàn chân siêu nhẹ, đế Air Max êm ái đàn hồi tối ưu lực chạy.",
+    "price": 3450000,
+    "category": "Thời trang",
+    "category_id": 10,
+    "size": "42",
+    "color": "Xám Trắng"
+  }
+]

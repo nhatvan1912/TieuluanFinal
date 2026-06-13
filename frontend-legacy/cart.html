@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ hàng | PHÚC ARTISAN</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <nav class="navbar glass">
+        <a href="index.html" class="logo" style="text-decoration:none;">
+            <ion-icon name="diamond-outline"></ion-icon> PHÚC ARTISAN
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Trang Chủ</a>
+            <a href="index.html#artisans-section">Nghệ Nhân</a>
+            <div class="dropdown">
+                <a href="index.html#products-section" class="dropdown-toggle">Bộ Sưu Tập <ion-icon name="chevron-down-outline"></ion-icon></a>
+                <div class="dropdown-menu" id="category-menu">
+                    <!-- Loaded dynamically -->
+                </div>
+            </div>
+            <a href="#">Tạp Chí</a>
+            <a href="orders.html">Đơn Hàng</a>
+        </div>
+        <div class="nav-actions">
+            <span id="user-greeting" style="display:none;">
+                <b id="user-name" style="color:var(--primary);"></b>
+            </span>
+            <a href="cart.html" class="cart-icon" style="color:var(--primary);">
+                <ion-icon name="bag"></ion-icon>
+                <span class="badge" id="cart-badge">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <div class="cart-page container" style="padding-top:80px;">
+        <div class="section-title">
+            <h2><ion-icon name="bag-outline" style="color:var(--primary);"></ion-icon> Giỏ hàng</h2>
+        </div>
+
+        <div style="display:grid; grid-template-columns:2fr 1fr; gap:24px; align-items:start;">
+            <!-- Cart Items -->
+            <div>
+                <div id="cart-items-list">
+                    <!-- Rendered by JS -->
+                </div>
+            </div>
+
+            <!-- Summary -->
+            <div class="cart-summary" style="position:sticky; top:80px;">
+                <h3 style="margin-bottom:16px; font-size:1.1rem; font-weight:700;">Tóm tắt đơn hàng</h3>
+                <div style="display:flex; justify-content:space-between; margin-bottom:12px; color:var(--text-muted); font-size:0.9rem;">
+                    <span>Số lượng (<span id="summary-qty">0</span> SP)</span>
+                    <span id="summary-subtotal">$0.00</span>
+                </div>
+                <div id="discount-row" style="display:none; justify-content:space-between; margin-bottom:12px; color:var(--danger); font-size:0.9rem;">
+                    <span>Giảm giá (Voucher)</span>
+                    <span id="summary-discount">-$0.00</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; margin-bottom:8px; color:var(--text-muted); font-size:0.9rem;">
+                    <span>Phí vận chuyển</span>
+                    <span style="color:var(--success);">Miễn phí</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; margin-bottom:20px; font-size:1.3rem; font-weight:800; color:var(--primary); padding-top:12px; border-top:1px solid var(--glass-border);">
+                    <span>Tổng</span>
+                    <span id="summary-total">$0.00</span>
+                </div>
+                
+                <!-- Mã Giảm Giá (Voucher Service) -->
+                <div class="form-group" style="margin-bottom:16px;">
+                    <label>Mã giảm giá (Voucher)</label>
+                    <div style="display:flex; gap:8px;">
+                        <input type="text" id="voucher-code" class="form-input" style="text-transform:uppercase;" placeholder="VD: KHUYENMAI10">
+                        <button class="btn-secondary" onclick="applyVoucher()" style="padding:0 16px; font-size:0.8rem; white-space:nowrap;">Áp dụng</button>
+                    </div>
+                    <span id="voucher-msg" style="font-size:0.75rem; margin-top:4px; display:none;"></span>
+                </div>
+
+                <div class="form-group" style="margin-bottom:12px;">
+                    <label>Số điện thoại liên hệ</label>
+                    <input type="text" id="shipping-phone" class="form-input" placeholder="VD: 0987654321">
+                </div>
+                
+                <div class="form-group" style="margin-bottom:12px;">
+                    <label>Địa chỉ giao hàng</label>
+                    <input type="text" id="shipping-address" class="form-input" placeholder="VD: 122 Hoàng Quốc Việt, Cầu Giấy, Hà Nội">
+                </div>
+
+                <div class="form-group" style="margin-bottom:20px;">
+                    <label>Phương thức thanh toán</label>
+                    <select id="payment-method" class="form-input">
+                        <option value="MOMO">Ví Momo</option>
+                        <option value="VNPAY">Cổng VNPAY</option>
+                        <option value="BANK_TRANSFER">Chuyển khoản Ngân hàng (Simulated)</option>
+                    </select>
+                </div>
+
+                <button class="btn-primary w-100" id="checkout-btn" onclick="processCheckout()">
+                    <ion-icon name="card-outline"></ion-icon> Đặt hàng & Thanh toán
+                </button>
+            </div>
+        </div>
+
+        <!-- Hot & AI Recommendations -->
+        <div style="margin-top: 60px; margin-bottom: 60px;">
+            <div class="section-title text-center">
+                <h2>Tuyệt Tác Được Săn Đón & Gợi Ý AI</h2>
+                <p>Khám phá thêm các thiết kế độc bản được tuyển chọn cho bạn</p>
+            </div>
+            <div class="product-grid" id="hot-ai-product-grid">
+                <div class="mock-loading">Đang tải tuyệt tác...</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Success Overlay -->
+    <div class="overlay" id="overlay">
+        <div class="modal" style="text-align:center;">
+            <ion-icon name="checkmark-circle" style="color:var(--success); font-size:56px;"></ion-icon>
+            <h2 style="margin-top:12px;">Đặt hàng thành công!</h2>
+            <p id="order-message" style="color:var(--text-muted); margin:8px 0 16px;">Đơn hàng đang được xử lý...</p>
+            <div class="order-details">
+                <p>Mã đơn: <b id="placed-order-id"></b></p>
+                <p>Tổng tiền: <b id="placed-order-total"></b></p>
+            </div>
+            <button class="btn-primary" onclick="completeAndReturn()">Tiếp tục mua sắm</button>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="js/auth.js"></script>
+    <script>
+        let cart = JSON.parse(localStorage.getItem('ecom_cart')) || [];
+
+        function renderCart() {
+            const container = document.getElementById('cart-items-list');
+            if (!cart.length) {
+                container.innerHTML = `
+                    <div class="empty-state">
+                        <ion-icon name="bag-outline"></ion-icon>
+                        <p>Giỏ hàng trống</p>
+                        <a href="index.html" class="btn-primary mt-2" style="display:inline-flex;"><ion-icon name="flash-outline"></ion-icon> Mua sắm</a>
+                    </div>`;
+                document.getElementById('checkout-btn').disabled = true;
+                updateSummary();
+                return;
+            }
+            container.innerHTML = cart.map((item, i) => `
+                <div class="cart-item">
+                    <div class="cart-item-details">
+                        <h4>${item.name}</h4>
+                        <p style="font-size:0.8rem; color:var(--text-muted);">Đơn giá: ${formatPrice(item.price)}</p>
+                    </div>
+                    <div class="cart-item-actions">
+                        <div class="qty-stepper">
+                            <button onclick="changeQty(${i}, -1)">−</button>
+                            <span class="qty-value">${item.quantity}</span>
+                            <button onclick="changeQty(${i}, 1)">+</button>
+                        </div>
+                        <span class="cart-item-price">${formatPrice(item.price * item.quantity)}</span>
+                        <button class="btn-danger" onclick="removeItem(${i})">Xóa</button>
+                    </div>
+                </div>
+            `).join('');
+            updateSummary();
+        }
+
+        let activeDiscount = 0;
+        let activeVoucherCode = null;
+
+        function changeQty(index, delta) {
+            cart[index].quantity += delta;
+            if (cart[index].quantity <= 0) cart.splice(index, 1);
+            localStorage.setItem('ecom_cart', JSON.stringify(cart));
+            
+            // Reset voucher when cart quantity changes
+            activeDiscount = 0;
+            activeVoucherCode = null;
+            if (document.getElementById('voucher-code')) {
+                document.getElementById('voucher-code').value = '';
+            }
+            if (document.getElementById('voucher-msg')) {
+                document.getElementById('voucher-msg').style.display = 'none';
+            }
+            
+            renderCart();
+        }
+
+        function updateSummary() {
+            const qty = cart.reduce((s, i) => s + i.quantity, 0);
+            const subtotal = cart.reduce((s, i) => s + i.price * i.quantity, 0);
+            
+            document.getElementById('summary-qty').innerText = qty;
+            document.getElementById('summary-subtotal').innerText = formatPrice(subtotal);
+            
+            if (activeDiscount > 0) {
+                document.getElementById('discount-row').style.display = 'flex';
+                document.getElementById('summary-discount').innerText = '-' + formatPrice(activeDiscount);
+            } else {
+                document.getElementById('discount-row').style.display = 'none';
+            }
+            
+            const total = Math.max(0, subtotal - activeDiscount);
+            document.getElementById('summary-total').innerText = formatPrice(total);
+            document.getElementById('cart-badge').innerText = qty;
+        }
+
+        async function applyVoucher() {
+            const codeInput = document.getElementById('voucher-code');
+            const code = codeInput.value.trim().toUpperCase();
+            
+            if (!code) {
+                showVoucherMsg('Vui lòng nhập mã giảm giá', 'error');
+                return;
+            }
+            
+            const subtotal = cart.reduce((s, i) => s + i.price * i.quantity, 0);
+            if (subtotal === 0) return;
+            
+            try {
+                const res = await API.post('/api/vouchers/apply', {
+                    code: code,
+                    order_total: subtotal
+                });
+                const data = await res.json();
+                if (res.ok) {
+                    activeDiscount = data.discount_amount;
+                    activeVoucherCode = code;
+                    showVoucherMsg(`Áp dụng thành công! Giảm ${formatPrice(activeDiscount)}`, 'success');
+                    updateSummary();
+                } else {
+                    activeDiscount = 0;
+                    activeVoucherCode = null;
+                    showVoucherMsg(data.detail || 'Mã giảm giá không hợp lệ', 'error');
+                    updateSummary();
+                }
+            } catch (err) {
+                showVoucherMsg('Không thể kết nối Voucher Service', 'error');
+            }
+        }
+        
+        function showVoucherMsg(msg, type) {
+            const el = document.getElementById('voucher-msg');
+            if (el) {
+                el.innerText = msg;
+                el.style.display = 'block';
+                el.style.color = type === 'success' ? 'var(--success)' : 'var(--danger)';
+            }
+        }
+
+        function removeItem(index) {
+            cart.splice(index, 1);
+            localStorage.setItem('ecom_cart', JSON.stringify(cart));
+            
+            // Reset voucher
+            activeDiscount = 0;
+            activeVoucherCode = null;
+            if (document.getElementById('voucher-code')) {
+                document.getElementById('voucher-code').value = '';
+            }
+            if (document.getElementById('voucher-msg')) {
+                document.getElementById('voucher-msg').style.display = 'none';
+            }
+            
+            renderCart();
+            showToast('Đã xóa sản phẩm');
+        }
+
+        async function processCheckout() {
+            if (!cart.length) return;
+            const uid = Auth.getUserId();
+            if (!uid) { showToast('Vui lòng đăng nhập để đặt hàng', 'error'); return; }
+
+            const address = document.getElementById('shipping-address').value.trim();
+            const phone = document.getElementById('shipping-phone').value.trim();
+            const paymentMethod = document.getElementById('payment-method').value;
+
+            if (!phone) {
+                showToast('Vui lòng nhập số điện thoại nhận hàng!', 'error');
+                return;
+            }
+            if (!address) {
+                showToast('Vui lòng nhập địa chỉ giao hàng!', 'error');
+                return;
+            }
+
+            const btn = document.getElementById('checkout-btn');
+            btn.innerHTML = '<ion-icon name="sync" class="spin"></ion-icon> Đang xử lý...';
+            btn.disabled = true;
+
+            const items = cart.map(i => ({
+                product_id: i.product_id,
+                quantity: i.quantity,
+                price: i.price,
+                vendor_id: i.vendor_id || 0,
+                product_name: i.name
+            }));
+
+            try {
+                const payload = {
+                    user_id: uid,
+                    items,
+                    shipping_address: address,
+                    payment_method: paymentMethod,
+                    voucher_code: activeVoucherCode || undefined,
+                    note: `SĐT: ${phone}`
+                };
+                
+                const res = await API.post('/api/orders/create', payload);
+                const data = await res.json();
+
+                if (res.ok) {
+                    document.getElementById('placed-order-id').innerText = '#' + data.id;
+                    document.getElementById('placed-order-total').innerText = formatPrice(data.final_price);
+                    document.getElementById('order-message').innerText =
+                        data.status === 'PAID_AND_PROCESSING' ? 'Đặt đơn & Thanh toán simulated thành công! Đơn hàng đang được xử lý.' : 'Đơn hàng đang chờ xử lý.';
+                    document.getElementById('overlay').classList.add('active');
+
+                    // Clear cart
+                    cart = [];
+                    localStorage.setItem('ecom_cart', JSON.stringify(cart));
+                    renderCart();
+
+                    // Also clear server-side cart
+                    API.del(`/api/cart/clear?user_id=${uid}`).catch(() => {});
+                } else {
+                    showToast(data.detail || 'Lỗi đặt hàng', 'error');
+                }
+            } catch (err) {
+                showToast('Lỗi kết nối server', 'error');
+            } finally {
+                btn.innerHTML = '<ion-icon name="card-outline"></ion-icon> Đặt hàng & Thanh toán';
+                btn.disabled = false;
+            }
+        }
+
+        function completeAndReturn() {
+            document.getElementById('overlay').classList.remove('active');
+            window.location.href = 'orders.html';
+        }
+
+        async function loadHotAndAIProducts() {
+            const grid = document.getElementById('hot-ai-product-grid');
+            try {
+                const uid = Auth.getUserId() || 15;
+                const resProducts = await API.get('/api/products/');
+                let allProducts = [];
+                if (resProducts.ok) allProducts = await resProducts.json();
+
+                const resAI = await API.get(`/api/ai/recommend?user_id=${uid}`);
+                let aiRecommendations = [];
+                if (resAI.ok) {
+                    const data = await resAI.json();
+                    aiRecommendations = data.recommendations.map(r => r.product_id);
+                }
+
+                if (allProducts.length === 0) {
+                     grid.innerHTML = '<div class="empty-state">Chưa có gợi ý nào.</div>';
+                     return;
+                }
+
+                let displayProducts = allProducts.filter(p => aiRecommendations.includes(p.id));
+                const otherProducts = allProducts.filter(p => !aiRecommendations.includes(p.id));
+                
+                displayProducts = [...displayProducts, ...otherProducts].slice(0, 4);
+                
+                grid.innerHTML = '';
+                displayProducts.forEach(p => {
+                    const isAI = aiRecommendations.includes(p.id);
+                    const aiBadge = isAI ? `<div class="ai-badge"><ion-icon name="analytics"></ion-icon> AI Đề Xuất</div>` : `<div class="ai-badge" style="background:rgba(212,175,55,0.15); color:var(--primary); border-color:var(--primary);"><ion-icon name="flame"></ion-icon> Xu Hướng</div>`;
+                    const stockInfo = p.stock !== undefined ? `<div class="stock">Sẵn sàng: ${p.stock} sản phẩm</div>` : '';
+                    const escapedName = p.name.replace(/'/g, "\\'");
+                    const safeImgUrl = p.image_url || `https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80`;
+
+                    grid.innerHTML += `
+                        <div class="product-card">
+                            ${aiBadge}
+                            <div class="product-img">
+                                <img src="${safeImgUrl}" alt="${p.name}">
+                            </div>
+                            <div class="product-info">
+                                <span class="vendor-name">PHÚC STORE</span>
+                                <h3>${p.name}</h3>
+                                ${stockInfo}
+                                <div class="price">${formatPrice(p.price)}</div>
+                            </div>
+                            <button class="btn-primary" onclick="addToCartCartPage(${p.id}, '${escapedName}', ${p.price})">
+                                <ion-icon name="bag-add-outline"></ion-icon> Thêm vào giỏ
+                            </button>
+                        </div>
+                    `;
+                });
+            } catch (e) {
+                console.error(e);
+                grid.innerHTML = '<div class="mock-loading">Không thể tải gợi ý.</div>';
+            }
+        }
+
+        function addToCartCartPage(id, name, price) {
+            const existing = cart.find(x => x.product_id === id);
+            if (existing) {
+                existing.quantity += 1;
+            } else {
+                cart.push({ product_id: id, name, price, quantity: 1 });
+            }
+            localStorage.setItem('ecom_cart', JSON.stringify(cart));
+            renderCart();
+            showToast("Đã thêm vào giỏ hàng!");
+            
+            const uid = Auth.getUserId();
+            if (uid) {
+                API.post('/api/ai/behavior', { user_id: uid, product_id: id, action: 'add_to_cart' }).catch(() => {});
+            }
+        }
+
+        async function loadCategories() {
+            const menu = document.getElementById('category-menu');
+            if (!menu) return;
+            try {
+                const res = await API.get('/api/products/categories');
+                if (res.ok) {
+                    const categories = await res.json();
+                    menu.innerHTML = '';
+                    categories.forEach(c => {
+                        menu.innerHTML += `<a href="index.html#products-section" onclick="showToast('Đang hiển thị danh mục: ${c.name}')">${c.name}</a>`;
+                    });
+                }
+            } catch (e) {}
+        }
+
+        // Init
+        const u = Auth.getUser();
+        if (u) {
+            document.getElementById('user-greeting').style.display = 'inline';
+            document.getElementById('user-name').innerText = u.name;
+        }
+        renderCart();
+        loadHotAndAIProducts();
+        loadCategories();
+    </script>
+</body>
+</html>
